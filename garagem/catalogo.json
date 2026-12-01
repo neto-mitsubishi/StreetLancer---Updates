@@ -1,6 +1,16 @@
 {
- "versao": 14,
+ "versao": 15,
  "carros": [
+  {
+   "id": "audi-a3-2001",
+   "marca": "Audi",
+   "modelo": "A3",
+   "anos": "1999 a 2006",
+   "carroceria": "Hatch",
+   "imagem": "imagens/audi-a3-2001.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/audi-a3-2001.png"
+  },
   {
    "id": "audi-a3-2014",
    "marca": "Audi",
@@ -20,6 +30,16 @@
    "imagem": "imagens/audi-a4-2013.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/audi-a4-2013.png"
+  },
+  {
+   "id": "audi-q3-2014",
+   "marca": "Audi",
+   "modelo": "Q3",
+   "anos": "2012 a 2018",
+   "carroceria": "SUV",
+   "imagem": "imagens/audi-q3-2014.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/audi-q3-2014.png"
   },
   {
    "id": "audi-r8-2015",
@@ -392,6 +412,16 @@
    "imagem_lado": "imagens/lado/chevrolet-equinox-2018.png"
   },
   {
+   "id": "chevrolet-ipanema-1991",
+   "marca": "Chevrolet",
+   "modelo": "Ipanema",
+   "anos": "1989 a 1998",
+   "carroceria": "Perua",
+   "imagem": "imagens/chevrolet-ipanema-1991.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-ipanema-1991.png"
+  },
+  {
    "id": "chevrolet-kadett-1992",
    "marca": "Chevrolet",
    "modelo": "Kadett GSi",
@@ -400,6 +430,16 @@
    "imagem": "imagens/chevrolet-kadett-1992.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/chevrolet-kadett-1992.png"
+  },
+  {
+   "id": "chevrolet-malibu-2011",
+   "marca": "Chevrolet",
+   "modelo": "Malibu",
+   "anos": "2008 a 2012",
+   "carroceria": "Sedã",
+   "imagem": "imagens/chevrolet-malibu-2011.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-malibu-2011.png"
   },
   {
    "id": "chevrolet-marajo-1985",
@@ -572,6 +612,16 @@
    "imagem_lado": "imagens/lado/chevrolet-silverado-2019.png"
   },
   {
+   "id": "chevrolet-sonic-2013",
+   "marca": "Chevrolet",
+   "modelo": "Sonic",
+   "anos": "2012 a 2014",
+   "carroceria": "Hatch",
+   "imagem": "imagens/chevrolet-sonic-2013.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-sonic-2013.png"
+  },
+  {
    "id": "chevrolet-spin-2013",
    "marca": "Chevrolet",
    "modelo": "Spin",
@@ -662,6 +712,16 @@
    "imagem_lado": "imagens/lado/chevrolet-zafira-2008.png"
   },
   {
+   "id": "citroen-aircross-2012",
+   "marca": "Citroën",
+   "modelo": "Aircross",
+   "anos": "2011 a 2020",
+   "carroceria": "SUV",
+   "imagem": "imagens/citroen-aircross-2012.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/citroen-aircross-2012.png"
+  },
+  {
    "id": "citroen-basalt-2024",
    "marca": "Citroën",
    "modelo": "Basalt",
@@ -722,6 +782,16 @@
    "imagem_lado": "imagens/lado/citroen-c4-2010.png"
   },
   {
+   "id": "citroen-xsara-picasso-2005",
+   "marca": "Citroën",
+   "modelo": "Xsara Picasso",
+   "anos": "2001 a 2012",
+   "carroceria": "Minivan",
+   "imagem": "imagens/citroen-xsara-picasso-2005.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/citroen-xsara-picasso-2005.png"
+  },
+  {
    "id": "dodge-challenger-2015",
    "marca": "Dodge",
    "modelo": "Challenger",
@@ -740,6 +810,16 @@
    "imagem": "imagens/dodge-charger-1970.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/dodge-charger-1970.png"
+  },
+  {
+   "id": "dodge-journey-2010",
+   "marca": "Dodge",
+   "modelo": "Journey",
+   "anos": "2009 a 2019",
+   "carroceria": "SUV",
+   "imagem": "imagens/dodge-journey-2010.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/dodge-journey-2010.png"
   },
   {
    "id": "fiat-147-1980",
@@ -942,6 +1022,16 @@
    "imagem_lado": "imagens/lado/fiat-punto-2008.png"
   },
   {
+   "id": "fiat-stilo-2008",
+   "marca": "Fiat",
+   "modelo": "Stilo",
+   "anos": "2002 a 2010",
+   "carroceria": "Hatch",
+   "imagem": "imagens/fiat-stilo-2008.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-stilo-2008.png"
+  },
+  {
    "id": "fiat-strada-2004",
    "marca": "Fiat",
    "modelo": "Strada",
@@ -1092,6 +1182,16 @@
    "imagem_lado": "imagens/lado/ford-corcel-ii-1980.png"
   },
   {
+   "id": "ford-courier-2005",
+   "marca": "Ford",
+   "modelo": "Courier",
+   "anos": "1998 a 2013",
+   "carroceria": "Picape",
+   "imagem": "imagens/ford-courier-2005.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-courier-2005.png"
+  },
+  {
    "id": "ford-del-rey-1985",
    "marca": "Ford",
    "modelo": "Del Rey",
@@ -1162,6 +1262,16 @@
    "imagem_lado": "imagens/lado/ford-f150-2015.png"
   },
   {
+   "id": "ford-f250-2005",
+   "marca": "Ford",
+   "modelo": "F-250",
+   "anos": "1998 a 2011",
+   "carroceria": "Picape",
+   "imagem": "imagens/ford-f250-2005.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-f250-2005.png"
+  },
+  {
    "id": "ford-fiesta-2003",
    "marca": "Ford",
    "modelo": "Fiesta",
@@ -1182,6 +1292,16 @@
    "imagem_lado": "imagens/lado/ford-fiesta-2011.png"
   },
   {
+   "id": "ford-focus-2009",
+   "marca": "Ford",
+   "modelo": "Focus",
+   "anos": "2009 a 2013",
+   "carroceria": "Hatch",
+   "imagem": "imagens/ford-focus-2009.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-focus-2009.png"
+  },
+  {
    "id": "ford-focus-2014",
    "marca": "Ford",
    "modelo": "Focus",
@@ -1190,6 +1310,16 @@
    "imagem": "imagens/ford-focus-2014.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/ford-focus-2014.png"
+  },
+  {
+   "id": "ford-fusion-2008",
+   "marca": "Ford",
+   "modelo": "Fusion",
+   "anos": "2006 a 2012",
+   "carroceria": "Sedã",
+   "imagem": "imagens/ford-fusion-2008.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-fusion-2008.png"
   },
   {
    "id": "ford-fusion-2013",
@@ -1370,6 +1500,16 @@
    "imagem": "imagens/honda-accord-2008.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/honda-accord-2008.png"
+  },
+  {
+   "id": "honda-accord-2018",
+   "marca": "Honda",
+   "modelo": "Accord",
+   "anos": "2018 a 2022",
+   "carroceria": "Sedã",
+   "imagem": "imagens/honda-accord-2018.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-accord-2018.png"
   },
   {
    "id": "honda-city-2010",
@@ -1692,6 +1832,16 @@
    "imagem_lado": "imagens/lado/hyundai-i30-2009.png"
   },
   {
+   "id": "hyundai-ix35-2012",
+   "marca": "Hyundai",
+   "modelo": "ix35",
+   "anos": "2010 a 2017",
+   "carroceria": "SUV",
+   "imagem": "imagens/hyundai-ix35-2012.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hyundai-ix35-2012.png"
+  },
+  {
    "id": "hyundai-tucson-2017",
    "marca": "Hyundai",
    "modelo": "New Tucson",
@@ -1720,6 +1870,16 @@
    "imagem": "imagens/hyundai-santa-fe-2021.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/hyundai-santa-fe-2021.png"
+  },
+  {
+   "id": "hyundai-sonata-2011",
+   "marca": "Hyundai",
+   "modelo": "Sonata",
+   "anos": "2010 a 2014",
+   "carroceria": "Sedã",
+   "imagem": "imagens/hyundai-sonata-2011.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hyundai-sonata-2011.png"
   },
   {
    "id": "hyundai-tucson-2010",
@@ -1822,6 +1982,16 @@
    "imagem_lado": "imagens/lado/kia-cerato-2014.png"
   },
   {
+   "id": "kia-optima-2012",
+   "marca": "Kia",
+   "modelo": "Optima",
+   "anos": "2011 a 2015",
+   "carroceria": "Sedã",
+   "imagem": "imagens/kia-optima-2012.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/kia-optima-2012.png"
+  },
+  {
    "id": "kia-picanto-2012",
    "marca": "Kia",
    "modelo": "Picanto",
@@ -1882,6 +2052,26 @@
    "imagem_lado": "imagens/lado/kia-stinger-2018.png"
   },
   {
+   "id": "land-rover-defender-2020",
+   "marca": "Land Rover",
+   "modelo": "Defender",
+   "anos": "2020 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/land-rover-defender-2020.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/land-rover-defender-2020.png"
+  },
+  {
+   "id": "land-rover-discovery-sport-2016",
+   "marca": "Land Rover",
+   "modelo": "Discovery Sport",
+   "anos": "2015 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/land-rover-discovery-sport-2016.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/land-rover-discovery-sport-2016.png"
+  },
+  {
    "id": "land-rover-evoque-2012",
    "marca": "Land Rover",
    "modelo": "Range Rover Evoque",
@@ -1890,6 +2080,16 @@
    "imagem": "imagens/land-rover-evoque-2012.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/land-rover-evoque-2012.png"
+  },
+  {
+   "id": "mazda-3-2010",
+   "marca": "Mazda",
+   "modelo": "Mazda3",
+   "anos": "2009 a 2013",
+   "carroceria": "Hatch",
+   "imagem": "imagens/mazda-3-2010.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mazda-3-2010.png"
   },
   {
    "id": "mazda-mx5-2016",
@@ -1950,6 +2150,16 @@
    "imagem": "imagens/mercedes-a-class-2014.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/mercedes-a-class-2014.png"
+  },
+  {
+   "id": "mercedes-classe-a-2000",
+   "marca": "Mercedes-Benz",
+   "modelo": "Classe A W168",
+   "anos": "1999 a 2005",
+   "carroceria": "Hatch",
+   "imagem": "imagens/mercedes-classe-a-2000.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mercedes-classe-a-2000.png"
   },
   {
    "id": "mercedes-c-class-2015",
@@ -2040,6 +2250,16 @@
    "imagem": "imagens/mitsubishi-galant-vr4-1998.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-galant-vr4-1998.png"
+  },
+  {
+   "id": "mitsubishi-l200-outdoor-2010",
+   "marca": "Mitsubishi",
+   "modelo": "L200 Outdoor",
+   "anos": "2004 a 2013",
+   "carroceria": "Picape",
+   "imagem": "imagens/mitsubishi-l200-outdoor-2010.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-l200-outdoor-2010.png"
   },
   {
    "id": "mitsubishi-l200-sport-2004",
@@ -2152,6 +2372,16 @@
    "imagem_lado": "imagens/lado/mitsubishi-outlander-2023.png"
   },
   {
+   "id": "mitsubishi-pajero-dakar-2012",
+   "marca": "Mitsubishi",
+   "modelo": "Pajero Dakar",
+   "anos": "2009 a 2016",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-pajero-dakar-2012.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-pajero-dakar-2012.png"
+  },
+  {
    "id": "mitsubishi-pajero-full-2007",
    "marca": "Mitsubishi",
    "modelo": "Pajero Full",
@@ -2190,6 +2420,16 @@
    "imagem": "imagens/mitsubishi-pajero-tr4-2003.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-pajero-tr4-2003.png"
+  },
+  {
+   "id": "nissan-180sx-1995",
+   "marca": "Nissan",
+   "modelo": "180SX",
+   "anos": "1989 a 1998",
+   "carroceria": "Cupê",
+   "imagem": "imagens/nissan-180sx-1995.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-180sx-1995.png"
   },
   {
    "id": "nissan-350z-2003",
@@ -2322,6 +2562,16 @@
    "imagem_lado": "imagens/lado/nissan-silvia-s15-1999.png"
   },
   {
+   "id": "nissan-skyline-r32-1990",
+   "marca": "Nissan",
+   "modelo": "Skyline GT-R R32",
+   "anos": "1989 a 1994",
+   "carroceria": "Cupê",
+   "imagem": "imagens/nissan-skyline-r32-1990.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-skyline-r32-1990.png"
+  },
+  {
    "id": "nissan-skyline-r34-1999",
    "marca": "Nissan",
    "modelo": "Skyline GT-R R34",
@@ -2432,6 +2682,16 @@
    "imagem_lado": "imagens/lado/peugeot-3008-2018.png"
   },
   {
+   "id": "peugeot-307-2008",
+   "marca": "Peugeot",
+   "modelo": "307",
+   "anos": "2002 a 2012",
+   "carroceria": "Hatch",
+   "imagem": "imagens/peugeot-307-2008.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/peugeot-307-2008.png"
+  },
+  {
    "id": "peugeot-308-2012",
    "marca": "Peugeot",
    "modelo": "308",
@@ -2470,6 +2730,16 @@
    "imagem": "imagens/porsche-cayenne-2015.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/porsche-cayenne-2015.png"
+  },
+  {
+   "id": "puma-gte-1975",
+   "marca": "Puma",
+   "modelo": "GTE",
+   "anos": "1970 a 1980",
+   "carroceria": "Cupê",
+   "imagem": "imagens/puma-gte-1975.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/puma-gte-1975.png"
   },
   {
    "id": "ram-1500-2019",
@@ -2622,6 +2892,26 @@
    "imagem_lado": "imagens/lado/renault-sandero-stepway-2015.png"
   },
   {
+   "id": "renault-scenic-2005",
+   "marca": "Renault",
+   "modelo": "Scénic",
+   "anos": "1999 a 2011",
+   "carroceria": "Minivan",
+   "imagem": "imagens/renault-scenic-2005.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/renault-scenic-2005.png"
+  },
+  {
+   "id": "subaru-brz-2022",
+   "marca": "Subaru",
+   "modelo": "BRZ",
+   "anos": "2022 a 2025",
+   "carroceria": "Cupê",
+   "imagem": "imagens/subaru-brz-2022.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/subaru-brz-2022.png"
+  },
+  {
    "id": "subaru-forester-2019",
    "marca": "Subaru",
    "modelo": "Forester",
@@ -2650,6 +2940,16 @@
    "imagem": "imagens/subaru-impreza-wrx-sti-2008.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/subaru-impreza-wrx-sti-2008.png"
+  },
+  {
+   "id": "subaru-legacy-2005",
+   "marca": "Subaru",
+   "modelo": "Legacy",
+   "anos": "2004 a 2009",
+   "carroceria": "Sedã",
+   "imagem": "imagens/subaru-legacy-2005.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/subaru-legacy-2005.png"
   },
   {
    "id": "subaru-wrx-2022",
@@ -2782,6 +3082,16 @@
    "imagem_lado": "imagens/lado/toyota-corolla-cross-2025.png"
   },
   {
+   "id": "toyota-fielder-2006",
+   "marca": "Toyota",
+   "modelo": "Corolla Fielder",
+   "anos": "2004 a 2008",
+   "carroceria": "Perua",
+   "imagem": "imagens/toyota-fielder-2006.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-fielder-2006.png"
+  },
+  {
    "id": "toyota-etios-2013",
    "marca": "Toyota",
    "modelo": "Etios",
@@ -2790,6 +3100,16 @@
    "imagem": "imagens/toyota-etios-2013.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/toyota-etios-2013.png"
+  },
+  {
+   "id": "toyota-fj-cruiser-2010",
+   "marca": "Toyota",
+   "modelo": "FJ Cruiser",
+   "anos": "2007 a 2014",
+   "carroceria": "SUV",
+   "imagem": "imagens/toyota-fj-cruiser-2010.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-fj-cruiser-2010.png"
   },
   {
    "id": "toyota-supra-2020",
@@ -2870,6 +3190,16 @@
    "imagem": "imagens/toyota-sw4-2025.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/toyota-sw4-2025.png"
+  },
+  {
+   "id": "toyota-land-cruiser-prado-2010",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser Prado",
+   "anos": "2010 a 2017",
+   "carroceria": "SUV",
+   "imagem": "imagens/toyota-land-cruiser-prado-2010.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-land-cruiser-prado-2010.png"
   },
   {
    "id": "toyota-prius-2016",
@@ -3072,6 +3402,16 @@
    "imagem_lado": "imagens/lado/volkswagen-gol-g2-1996.png"
   },
   {
+   "id": "volkswagen-gol-g3-2002",
+   "marca": "Volkswagen",
+   "modelo": "Gol G3",
+   "anos": "1999 a 2005",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-gol-g3-2002.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-gol-g3-2002.png"
+  },
+  {
    "id": "volkswagen-gol-quadrado-1990",
    "marca": "Volkswagen",
    "modelo": "Gol GTI",
@@ -3190,6 +3530,16 @@
    "imagem": "imagens/volkswagen-parati-1998.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/volkswagen-parati-1998.png"
+  },
+  {
+   "id": "volkswagen-parati-g3-2003",
+   "marca": "Volkswagen",
+   "modelo": "Parati G3",
+   "anos": "1999 a 2005",
+   "carroceria": "Perua",
+   "imagem": "imagens/volkswagen-parati-g3-2003.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-parati-g3-2003.png"
   },
   {
    "id": "volkswagen-passat-2012",
@@ -3420,6 +3770,16 @@
    "imagem": "imagens/volvo-xc60-2019.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/volvo-xc60-2019.png"
+  },
+  {
+   "id": "volvo-xc90-2017",
+   "marca": "Volvo",
+   "modelo": "XC90",
+   "anos": "2015 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/volvo-xc90-2017.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volvo-xc90-2017.png"
   }
  ]
 }
