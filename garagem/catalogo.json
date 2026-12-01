@@ -1,5 +1,5 @@
 {
- "versao": 13,
+ "versao": 14,
  "carros": [
   {
    "id": "audi-a3-2014",
@@ -32,6 +32,16 @@
    "imagem_lado": "imagens/lado/audi-r8-2015.png"
   },
   {
+   "id": "audi-rs3-2022",
+   "marca": "Audi",
+   "modelo": "RS3 Sportback",
+   "anos": "2022 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/audi-rs3-2022.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/audi-rs3-2022.png"
+  },
+  {
    "id": "bmw-320i-e90-2008",
    "marca": "BMW",
    "modelo": "320i E90",
@@ -40,6 +50,16 @@
    "imagem": "imagens/bmw-320i-e90-2008.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/bmw-320i-e90-2008.png"
+  },
+  {
+   "id": "bmw-m2-2023",
+   "marca": "BMW",
+   "modelo": "M2",
+   "anos": "2023 a 2025",
+   "carroceria": "Cupê",
+   "imagem": "imagens/bmw-m2-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/bmw-m2-2023.png"
   },
   {
    "id": "bmw-m3-e46-2001",
@@ -112,6 +132,16 @@
    "imagem_lado": "imagens/lado/byd-dolphin-mini-2024.png"
   },
   {
+   "id": "byd-king-2025",
+   "marca": "BYD",
+   "modelo": "King",
+   "anos": "2025",
+   "carroceria": "Sedã",
+   "imagem": "imagens/byd-king-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/byd-king-2025.png"
+  },
+  {
    "id": "byd-seal-2024",
    "marca": "BYD",
    "modelo": "Seal",
@@ -130,6 +160,16 @@
    "imagem": "imagens/byd-song-plus-2023.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/byd-song-plus-2023.png"
+  },
+  {
+   "id": "byd-song-pro-2024",
+   "marca": "BYD",
+   "modelo": "Song Pro",
+   "anos": "2024 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/byd-song-pro-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/byd-song-pro-2024.png"
   },
   {
    "id": "caoa-chery-tiggo-7-2022",
@@ -250,6 +290,16 @@
    "imagem": "imagens/chevrolet-chevette-1985.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/chevrolet-chevette-1985.png"
+  },
+  {
+   "id": "chevrolet-chevette-hatch-1985",
+   "marca": "Chevrolet",
+   "modelo": "Chevette Hatch",
+   "anos": "1979 a 1987",
+   "carroceria": "Hatch",
+   "imagem": "imagens/chevrolet-chevette-hatch-1985.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-chevette-hatch-1985.png"
   },
   {
    "id": "chevrolet-classic-2010",
@@ -532,6 +582,16 @@
    "imagem_lado": "imagens/lado/chevrolet-spin-2013.png"
   },
   {
+   "id": "chevrolet-spin-2025",
+   "marca": "Chevrolet",
+   "modelo": "Spin",
+   "anos": "2025",
+   "carroceria": "Minivan",
+   "imagem": "imagens/chevrolet-spin-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-spin-2025.png"
+  },
+  {
    "id": "chevrolet-tracker-2017",
    "marca": "Chevrolet",
    "modelo": "Tracker",
@@ -600,6 +660,16 @@
    "imagem": "imagens/chevrolet-zafira-2008.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/chevrolet-zafira-2008.png"
+  },
+  {
+   "id": "citroen-basalt-2024",
+   "marca": "Citroën",
+   "modelo": "Basalt",
+   "anos": "2024 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/citroen-basalt-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/citroen-basalt-2024.png"
   },
   {
    "id": "citroen-c3-2013",
@@ -710,6 +780,16 @@
    "imagem": "imagens/fiat-argo-trekking-2020.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/fiat-argo-trekking-2020.png"
+  },
+  {
+   "id": "fiat-brava-2001",
+   "marca": "Fiat",
+   "modelo": "Brava",
+   "anos": "1999 a 2003",
+   "carroceria": "Hatch",
+   "imagem": "imagens/fiat-brava-2001.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-brava-2001.png"
   },
   {
    "id": "fiat-bravo-2012",
@@ -842,6 +922,16 @@
    "imagem_lado": "imagens/lado/fiat-pulse-2022.png"
   },
   {
+   "id": "fiat-pulse-abarth-2023",
+   "marca": "Fiat",
+   "modelo": "Pulse Abarth",
+   "anos": "2023 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/fiat-pulse-abarth-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-pulse-abarth-2023.png"
+  },
+  {
    "id": "fiat-punto-2008",
    "marca": "Fiat",
    "modelo": "Punto",
@@ -892,6 +982,16 @@
    "imagem_lado": "imagens/lado/fiat-tempra-1995.png"
   },
   {
+   "id": "fiat-tipo-1995",
+   "marca": "Fiat",
+   "modelo": "Tipo",
+   "anos": "1993 a 1997",
+   "carroceria": "Hatch",
+   "imagem": "imagens/fiat-tipo-1995.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-tipo-1995.png"
+  },
+  {
    "id": "fiat-titano-2024",
    "marca": "Fiat",
    "modelo": "Titano",
@@ -922,6 +1022,16 @@
    "imagem_lado": "imagens/lado/fiat-uno-2011.png"
   },
   {
+   "id": "fiat-uno-cs-1990",
+   "marca": "Fiat",
+   "modelo": "Uno CS",
+   "anos": "1984 a 1995",
+   "carroceria": "Hatch",
+   "imagem": "imagens/fiat-uno-cs-1990.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-uno-cs-1990.png"
+  },
+  {
    "id": "fiat-uno-mille-1995",
    "marca": "Fiat",
    "modelo": "Uno Mille",
@@ -942,6 +1052,16 @@
    "imagem_lado": "imagens/lado/fiat-uno-turbo-1994.png"
   },
   {
+   "id": "ford-belina-1980",
+   "marca": "Ford",
+   "modelo": "Belina",
+   "anos": "1970 a 1991",
+   "carroceria": "Perua",
+   "imagem": "imagens/ford-belina-1980.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-belina-1980.png"
+  },
+  {
    "id": "ford-bronco-sport-2021",
    "marca": "Ford",
    "modelo": "Bronco Sport",
@@ -950,6 +1070,16 @@
    "imagem": "imagens/ford-bronco-sport-2021.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/ford-bronco-sport-2021.png"
+  },
+  {
+   "id": "ford-corcel-gt-1972",
+   "marca": "Ford",
+   "modelo": "Corcel GT",
+   "anos": "1968 a 1977",
+   "carroceria": "Cupê",
+   "imagem": "imagens/ford-corcel-gt-1972.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-corcel-gt-1972.png"
   },
   {
    "id": "ford-corcel-ii-1980",
@@ -1140,6 +1270,16 @@
    "imagem": "imagens/ford-mustang-gt-2024.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/ford-mustang-gt-2024.png"
+  },
+  {
+   "id": "ford-mustang-mach1-2021",
+   "marca": "Ford",
+   "modelo": "Mustang Mach 1",
+   "anos": "2021 a 2023",
+   "carroceria": "Cupê",
+   "imagem": "imagens/ford-mustang-mach1-2021.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-mustang-mach1-2021.png"
   },
   {
    "id": "ford-pampa-1990",
@@ -1412,6 +1552,16 @@
    "imagem_lado": "imagens/lado/honda-hr-v-2023.png"
   },
   {
+   "id": "honda-integra-type-r-1998",
+   "marca": "Honda",
+   "modelo": "Integra Type R",
+   "anos": "1995 a 2001",
+   "carroceria": "Cupê",
+   "imagem": "imagens/honda-integra-type-r-1998.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-integra-type-r-1998.png"
+  },
+  {
    "id": "honda-nsx-1991",
    "marca": "Honda",
    "modelo": "NSX",
@@ -1440,6 +1590,16 @@
    "imagem": "imagens/honda-wrv-2017.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/honda-wrv-2017.png"
+  },
+  {
+   "id": "honda-wr-v-2025",
+   "marca": "Honda",
+   "modelo": "WR-V",
+   "anos": "2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/honda-wr-v-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-wr-v-2025.png"
   },
   {
    "id": "hyundai-azera-2012",
@@ -1552,6 +1712,16 @@
    "imagem_lado": "imagens/lado/hyundai-santa-fe-2013.png"
   },
   {
+   "id": "hyundai-santa-fe-2021",
+   "marca": "Hyundai",
+   "modelo": "Santa Fe",
+   "anos": "2019 a 2023",
+   "carroceria": "SUV",
+   "imagem": "imagens/hyundai-santa-fe-2021.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hyundai-santa-fe-2021.png"
+  },
+  {
    "id": "hyundai-tucson-2010",
    "marca": "Hyundai",
    "modelo": "Tucson",
@@ -1622,6 +1792,16 @@
    "imagem_lado": "imagens/lado/jeep-renegade-2016.png"
   },
   {
+   "id": "jeep-renegade-2022",
+   "marca": "Jeep",
+   "modelo": "Renegade",
+   "anos": "2022 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/jeep-renegade-2022.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/jeep-renegade-2022.png"
+  },
+  {
    "id": "jeep-wrangler-2018",
    "marca": "Jeep",
    "modelo": "Wrangler",
@@ -1650,6 +1830,16 @@
    "imagem": "imagens/kia-picanto-2012.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/kia-picanto-2012.png"
+  },
+  {
+   "id": "kia-sorento-2022",
+   "marca": "Kia",
+   "modelo": "Sorento",
+   "anos": "2021 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/kia-sorento-2022.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/kia-sorento-2022.png"
   },
   {
    "id": "kia-soul-2010",
@@ -1742,6 +1932,16 @@
    "imagem_lado": "imagens/lado/mazda-rx8-2004.png"
   },
   {
+   "id": "mercedes-a45-amg-2020",
+   "marca": "Mercedes-Benz",
+   "modelo": "A45 AMG",
+   "anos": "2020 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/mercedes-a45-amg-2020.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mercedes-a45-amg-2020.png"
+  },
+  {
    "id": "mercedes-a-class-2014",
    "marca": "Mercedes-Benz",
    "modelo": "Classe A",
@@ -1810,6 +2010,16 @@
    "imagem": "imagens/mitsubishi-eclipse-1995.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-eclipse-1995.png"
+  },
+  {
+   "id": "mitsubishi-eclipse-2006",
+   "marca": "Mitsubishi",
+   "modelo": "Eclipse",
+   "anos": "2006 a 2012",
+   "carroceria": "Cupê",
+   "imagem": "imagens/mitsubishi-eclipse-2006.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-eclipse-2006.png"
   },
   {
    "id": "mitsubishi-eclipse-cross-2018",
@@ -1932,6 +2142,16 @@
    "imagem_lado": "imagens/lado/mitsubishi-outlander-2014.png"
   },
   {
+   "id": "mitsubishi-outlander-2023",
+   "marca": "Mitsubishi",
+   "modelo": "Outlander",
+   "anos": "2022 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-outlander-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-outlander-2023.png"
+  },
+  {
    "id": "mitsubishi-pajero-full-2007",
    "marca": "Mitsubishi",
    "modelo": "Pajero Full",
@@ -1950,6 +2170,16 @@
    "imagem": "imagens/mitsubishi-pajero-sport-2016.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-pajero-sport-2016.png"
+  },
+  {
+   "id": "mitsubishi-pajero-sport-2024",
+   "marca": "Mitsubishi",
+   "modelo": "Pajero Sport",
+   "anos": "2020 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-pajero-sport-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-pajero-sport-2024.png"
   },
   {
    "id": "mitsubishi-pajero-tr4-2003",
@@ -2000,6 +2230,16 @@
    "imagem": "imagens/nissan-frontier-2017.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/nissan-frontier-2017.png"
+  },
+  {
+   "id": "nissan-frontier-2025",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "anos": "2023 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/nissan-frontier-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-frontier-2025.png"
   },
   {
    "id": "nissan-gtr-2009",
@@ -2202,6 +2442,16 @@
    "imagem_lado": "imagens/lado/peugeot-308-2012.png"
   },
   {
+   "id": "porsche-cayman-2017",
+   "marca": "Porsche",
+   "modelo": "718 Cayman",
+   "anos": "2017 a 2024",
+   "carroceria": "Cupê",
+   "imagem": "imagens/porsche-cayman-2017.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/porsche-cayman-2017.png"
+  },
+  {
    "id": "porsche-911-2016",
    "marca": "Porsche",
    "modelo": "911",
@@ -2230,6 +2480,16 @@
    "imagem": "imagens/ram-1500-2019.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/ram-1500-2019.png"
+  },
+  {
+   "id": "ram-rampage-2024",
+   "marca": "RAM",
+   "modelo": "Rampage",
+   "anos": "2024 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/ram-rampage-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ram-rampage-2024.png"
   },
   {
    "id": "renault-captur-2017",
@@ -2452,6 +2712,16 @@
    "imagem_lado": "imagens/lado/toyota-celica-2000.png"
   },
   {
+   "id": "toyota-celica-gt-four-1994",
+   "marca": "Toyota",
+   "modelo": "Celica GT-Four",
+   "anos": "1994 a 1999",
+   "carroceria": "Cupê",
+   "imagem": "imagens/toyota-celica-gt-four-1994.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-celica-gt-four-1994.png"
+  },
+  {
    "id": "toyota-corolla-2003",
    "marca": "Toyota",
    "modelo": "Corolla",
@@ -2592,6 +2862,16 @@
    "imagem_lado": "imagens/lado/toyota-sw4-2005.png"
   },
   {
+   "id": "toyota-sw4-2025",
+   "marca": "Toyota",
+   "modelo": "Hilux SW4",
+   "anos": "2021 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/toyota-sw4-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-sw4-2025.png"
+  },
+  {
    "id": "toyota-prius-2016",
    "marca": "Toyota",
    "modelo": "Prius",
@@ -2650,6 +2930,16 @@
    "imagem": "imagens/toyota-yaris-2019.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/toyota-yaris-2019.png"
+  },
+  {
+   "id": "toyota-yaris-cross-2025",
+   "marca": "Toyota",
+   "modelo": "Yaris Cross",
+   "anos": "2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/toyota-yaris-cross-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-yaris-cross-2025.png"
   },
   {
    "id": "volkswagen-amarok-2010",
@@ -2792,6 +3082,16 @@
    "imagem_lado": "imagens/lado/volkswagen-gol-quadrado-1990.png"
   },
   {
+   "id": "volkswagen-gol-gts-1990",
+   "marca": "Volkswagen",
+   "modelo": "Gol GTS",
+   "anos": "1987 a 1994",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-gol-gts-1990.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-gol-gts-1990.png"
+  },
+  {
    "id": "volkswagen-golf-1999",
    "marca": "Volkswagen",
    "modelo": "Golf",
@@ -2830,6 +3130,16 @@
    "imagem": "imagens/volkswagen-golf-gti-mk2-1990.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/volkswagen-golf-gti-mk2-1990.png"
+  },
+  {
+   "id": "volkswagen-golf-r-2018",
+   "marca": "Volkswagen",
+   "modelo": "Golf R",
+   "anos": "2014 a 2020",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-golf-r-2018.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-golf-r-2018.png"
   },
   {
    "id": "volkswagen-jetta-2011",
@@ -2910,6 +3220,16 @@
    "imagem": "imagens/volkswagen-polo-2018.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/volkswagen-polo-2018.png"
+  },
+  {
+   "id": "volkswagen-polo-gts-2021",
+   "marca": "Volkswagen",
+   "modelo": "Polo GTS",
+   "anos": "2020 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-polo-gts-2021.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-polo-gts-2021.png"
   },
   {
    "id": "volkswagen-polo-2003",
@@ -3022,6 +3342,16 @@
    "imagem_lado": "imagens/lado/volkswagen-tiguan-2018.png"
   },
   {
+   "id": "volkswagen-tiguan-allspace-2022",
+   "marca": "Volkswagen",
+   "modelo": "Tiguan Allspace",
+   "anos": "2018 a 2024",
+   "carroceria": "SUV",
+   "imagem": "imagens/volkswagen-tiguan-allspace-2022.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-tiguan-allspace-2022.png"
+  },
+  {
    "id": "volkswagen-up-2014",
    "marca": "Volkswagen",
    "modelo": "up!",
@@ -3040,6 +3370,16 @@
    "imagem": "imagens/volkswagen-virtus-2018.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/volkswagen-virtus-2018.png"
+  },
+  {
+   "id": "volkswagen-virtus-gts-2023",
+   "marca": "Volkswagen",
+   "modelo": "Virtus GTS",
+   "anos": "2022 a 2025",
+   "carroceria": "Sedã",
+   "imagem": "imagens/volkswagen-virtus-gts-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-virtus-gts-2023.png"
   },
   {
    "id": "volkswagen-voyage-g5",
