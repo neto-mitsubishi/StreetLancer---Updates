@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "0.52.0",
+  "versionCode": 53,
+  "versionName": "0.53.0",
   "apk": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/latest/download/StreetLancer.apk",
-  "notas": "Correcao rota gps inicial, correcao get cover spotify, correcao destino de uso de memoria ram, e ect..."
+  "notas": "Correcoes..."
 }
 
 
