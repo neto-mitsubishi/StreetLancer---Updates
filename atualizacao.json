@@ -1,9 +1,10 @@
 {
-  "versionCode": 58,
-  "versionName": "0.58.0",
+  "versionCode": 62,
+  "versionName": "0.62.0",
   "apk": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/latest/download/StreetLancer.apk",
-  "notas": "Correcoes."
+  "notas": "Correcoes, Layouts, Card Carplay e Android Auto."
 }
+
 
 
 
