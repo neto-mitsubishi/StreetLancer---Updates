@@ -1,5 +1,5 @@
 {
- "versao": 21,
+ "versao": 22,
  "carros": [
   {
    "id": "audi-a1-2012",
@@ -3586,8 +3586,7 @@
    "anos": "2026",
    "carroceria": "Picape",
    "imagem": "imagens/mitsubishi-l200-triton-hpe-s-2026.png",
-   "troca_cor": false,
-   "cor": "Cinza",
+   "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-l200-triton-hpe-s-2026.png"
   },
   {
@@ -3627,8 +3626,7 @@
    "anos": "2026",
    "carroceria": "Picape",
    "imagem": "imagens/mitsubishi-l200-triton-savana-2026.png",
-   "troca_cor": false,
-   "cor": "Vermelho",
+   "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-l200-triton-savana-2026.png"
   },
   {
@@ -3808,8 +3806,7 @@
    "anos": "2026",
    "carroceria": "SUV",
    "imagem": "imagens/mitsubishi-pajero-sport-2026.png",
-   "troca_cor": false,
-   "cor": "Cinza",
+   "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-pajero-sport-2026.png"
   },
   {
