@@ -1,5 +1,5 @@
 {
- "versao": 23,
+ "versao": 24,
  "carros": [
   {
    "id": "audi-a1-2012",
@@ -990,6 +990,16 @@
    "imagem": "imagens/chevrolet-s10-2025.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/chevrolet-s10-2025.png"
+  },
+  {
+   "id": "chevrolet-s10-high-country-2024",
+   "marca": "Chevrolet",
+   "modelo": "S10 High Country",
+   "anos": "2024 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/chevrolet-s10-high-country-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-s10-high-country-2024.png"
   },
   {
    "id": "chevrolet-silverado-1998",
@@ -2312,6 +2322,16 @@
    "imagem_lado": "imagens/lado/ford-ranger-raptor-2024.png"
   },
   {
+   "id": "ford-ranger-xls-2024",
+   "marca": "Ford",
+   "modelo": "Ranger XLS",
+   "anos": "2024 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/ford-ranger-xls-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-ranger-xls-2024.png"
+  },
+  {
    "id": "ford-territory-2021",
    "marca": "Ford",
    "modelo": "Territory",
@@ -2550,6 +2570,16 @@
    "imagem": "imagens/honda-civic-type-r-2023.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/honda-civic-type-r-2023.png"
+  },
+  {
+   "id": "honda-civic-type-r-2024",
+   "marca": "Honda",
+   "modelo": "Civic Type R",
+   "anos": "2023 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/honda-civic-type-r-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-civic-type-r-2024.png"
   },
   {
    "id": "honda-cr-v-2008",
@@ -2797,9 +2827,9 @@
    "modelo": "HB20",
    "anos": "2023 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/hyundai-hb20-2025.png",
+   "imagem": "imagens/hyundai-hb20-2025-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/hyundai-hb20-2025.png"
+   "imagem_lado": "imagens/lado/hyundai-hb20-2025-v2.png"
   },
   {
    "id": "hyundai-hb20s-2013",
@@ -3036,9 +3066,9 @@
    "modelo": "Compass",
    "anos": "2022 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/jeep-compass-2025.png",
+   "imagem": "imagens/jeep-compass-2025-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/jeep-compass-2025.png"
+   "imagem_lado": "imagens/lado/jeep-compass-2025-v2.png"
   },
   {
    "id": "jeep-gladiator-2021",
@@ -3991,6 +4021,16 @@
    "imagem_lado": "imagens/lado/mitsubishi-triton-2025.png"
   },
   {
+   "id": "mitsubishi-triton-katana-2025",
+   "marca": "Mitsubishi",
+   "modelo": "Triton Katana",
+   "anos": "2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/mitsubishi-triton-katana-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-triton-katana-2025.png"
+  },
+  {
    "id": "nissan-180sx-1995",
    "marca": "Nissan",
    "modelo": "180SX",
@@ -4006,9 +4046,9 @@
    "modelo": "350Z",
    "anos": "2003 a 2009",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-350z-2003.png",
+   "imagem": "imagens/nissan-350z-2003-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-350z-2003.png"
+   "imagem_lado": "imagens/lado/nissan-350z-2003-v2.png"
   },
   {
    "id": "nissan-370z-2010",
@@ -4018,7 +4058,7 @@
    "carroceria": "Cupê",
    "imagem": "imagens/nissan-370z-2010.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-370z-2010.png"
+   "imagem_lado": "imagens/lado/nissan-370z-2010-v2.png"
   },
   {
    "id": "nissan-frontier-2008",
@@ -4026,9 +4066,9 @@
    "modelo": "Frontier",
    "anos": "2008 a 2016",
    "carroceria": "Picape",
-   "imagem": "imagens/nissan-frontier-2008.png",
+   "imagem": "imagens/nissan-frontier-2008-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-frontier-2008.png"
+   "imagem_lado": "imagens/lado/nissan-frontier-2008-v2.png"
   },
   {
    "id": "nissan-frontier-2017",
@@ -4038,7 +4078,7 @@
    "carroceria": "Picape",
    "imagem": "imagens/nissan-frontier-2017.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-frontier-2017.png"
+   "imagem_lado": "imagens/lado/nissan-frontier-2017-v2.png"
   },
   {
    "id": "nissan-frontier-2025",
@@ -4046,9 +4086,9 @@
    "modelo": "Frontier",
    "anos": "2023 a 2025",
    "carroceria": "Picape",
-   "imagem": "imagens/nissan-frontier-2025.png",
+   "imagem": "imagens/nissan-frontier-2025-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-frontier-2025.png"
+   "imagem_lado": "imagens/lado/nissan-frontier-2025-v2.png"
   },
   {
    "id": "nissan-frontier-attack-2024",
@@ -4061,12 +4101,42 @@
    "imagem_lado": "imagens/lado/nissan-frontier-attack-2024.png"
   },
   {
+   "id": "nissan-frontier-attack-2025",
+   "marca": "Nissan",
+   "modelo": "Frontier Attack",
+   "anos": "2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/nissan-frontier-attack-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-frontier-attack-2025.png"
+  },
+  {
+   "id": "nissan-frontier-pro4x-2025",
+   "marca": "Nissan",
+   "modelo": "Frontier PRO-4X",
+   "anos": "2023 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/nissan-frontier-pro4x-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-frontier-pro4x-2025.png"
+  },
+  {
+   "id": "nissan-frontier-sl-2016",
+   "marca": "Nissan",
+   "modelo": "Frontier SL",
+   "anos": "2013 a 2016",
+   "carroceria": "Picape",
+   "imagem": "imagens/nissan-frontier-sl-2016.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-frontier-sl-2016.png"
+  },
+  {
    "id": "nissan-gtr-2009",
    "marca": "Nissan",
    "modelo": "GT-R",
    "anos": "2009 a 2024",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-gtr-2009.png",
+   "imagem": "imagens/nissan-gtr-2009-v2.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/nissan-gtr-2009.png"
   },
@@ -4076,9 +4146,9 @@
    "modelo": "Kicks",
    "anos": "2017 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/nissan-kicks-2017.png",
+   "imagem": "imagens/nissan-kicks-2017-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-kicks-2017.png"
+   "imagem_lado": "imagens/lado/nissan-kicks-2017-v2.png"
   },
   {
    "id": "nissan-kicks-2022",
@@ -4086,9 +4156,9 @@
    "modelo": "Kicks",
    "anos": "2022 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/nissan-kicks-2022.png",
+   "imagem": "imagens/nissan-kicks-2022-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-kicks-2022.png"
+   "imagem_lado": "imagens/lado/nissan-kicks-2022-v2.png"
   },
   {
    "id": "nissan-leaf-2020",
@@ -4096,9 +4166,9 @@
    "modelo": "Leaf",
    "anos": "2018 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/nissan-leaf-2020.png",
+   "imagem": "imagens/nissan-leaf-2020-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-leaf-2020.png"
+   "imagem_lado": "imagens/lado/nissan-leaf-2020-v2.png"
   },
   {
    "id": "nissan-livina-2012",
@@ -4106,9 +4176,9 @@
    "modelo": "Livina",
    "anos": "2009 a 2014",
    "carroceria": "Minivan",
-   "imagem": "imagens/nissan-livina-2012.png",
+   "imagem": "imagens/nissan-livina-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-livina-2012.png"
+   "imagem_lado": "imagens/lado/nissan-livina-2012-v2.png"
   },
   {
    "id": "nissan-march-2012",
@@ -4116,9 +4186,19 @@
    "modelo": "March",
    "anos": "2012 a 2020",
    "carroceria": "Hatch",
-   "imagem": "imagens/nissan-march-2012.png",
+   "imagem": "imagens/nissan-march-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-march-2012.png"
+   "imagem_lado": "imagens/lado/nissan-march-2012-v2.png"
+  },
+  {
+   "id": "nissan-pathfinder-2014",
+   "marca": "Nissan",
+   "modelo": "Pathfinder",
+   "anos": "2013 a 2020",
+   "carroceria": "SUV",
+   "imagem": "imagens/nissan-pathfinder-2014.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-pathfinder-2014.png"
   },
   {
    "id": "nissan-sentra-2007",
@@ -4126,9 +4206,19 @@
    "modelo": "Sentra",
    "anos": "2007 a 2013",
    "carroceria": "Sedã",
-   "imagem": "imagens/nissan-sentra-2007.png",
+   "imagem": "imagens/nissan-sentra-2007-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-sentra-2007.png"
+   "imagem_lado": "imagens/lado/nissan-sentra-2007-v2.png"
+  },
+  {
+   "id": "nissan-sentra-2007-se-r",
+   "marca": "Nissan",
+   "modelo": "Sentra SE-R",
+   "anos": "2007 a 2012",
+   "carroceria": "Sedã",
+   "imagem": "imagens/nissan-sentra-2007-se-r.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-sentra-2007-se-r.png"
   },
   {
    "id": "nissan-sentra-2014",
@@ -4146,9 +4236,9 @@
    "modelo": "Sentra",
    "anos": "2023 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/nissan-sentra-2023.png",
+   "imagem": "imagens/nissan-sentra-2023-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-sentra-2023.png"
+   "imagem_lado": "imagens/lado/nissan-sentra-2023-v2.png"
   },
   {
    "id": "nissan-silvia-s13-1989",
@@ -4158,7 +4248,7 @@
    "carroceria": "Cupê",
    "imagem": "imagens/nissan-silvia-s13-1989.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-silvia-s13-1989.png"
+   "imagem_lado": "imagens/lado/nissan-silvia-s13-1989-v2.png"
   },
   {
    "id": "nissan-silvia-s14-1996",
@@ -4168,7 +4258,7 @@
    "carroceria": "Cupê",
    "imagem": "imagens/nissan-silvia-s14-1996.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-silvia-s14-1996.png"
+   "imagem_lado": "imagens/lado/nissan-silvia-s14-1996-v2.png"
   },
   {
    "id": "nissan-silvia-s15-1999",
@@ -4176,9 +4266,9 @@
    "modelo": "Silvia S15",
    "anos": "1999 a 2002",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-silvia-s15-1999.png",
+   "imagem": "imagens/nissan-silvia-s15-1999-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-silvia-s15-1999.png"
+   "imagem_lado": "imagens/lado/nissan-silvia-s15-1999-v2.png"
   },
   {
    "id": "nissan-skyline-r32-1990",
@@ -4186,9 +4276,9 @@
    "modelo": "Skyline GT-R R32",
    "anos": "1989 a 1994",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-skyline-r32-1990.png",
+   "imagem": "imagens/nissan-skyline-r32-1990-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-skyline-r32-1990.png"
+   "imagem_lado": "imagens/lado/nissan-skyline-r32-1990-v2.png"
   },
   {
    "id": "nissan-skyline-r33-1996",
@@ -4196,9 +4286,9 @@
    "modelo": "Skyline GT-R R33",
    "anos": "1995 a 1998",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-skyline-r33-1996.png",
+   "imagem": "imagens/nissan-skyline-r33-1996-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-skyline-r33-1996.png"
+   "imagem_lado": "imagens/lado/nissan-skyline-r33-1996-v2.png"
   },
   {
    "id": "nissan-skyline-r34-1999",
@@ -4216,9 +4306,9 @@
    "modelo": "Tiida",
    "anos": "2007 a 2013",
    "carroceria": "Hatch",
-   "imagem": "imagens/nissan-tiida-2010.png",
+   "imagem": "imagens/nissan-tiida-2010-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-tiida-2010.png"
+   "imagem_lado": "imagens/lado/nissan-tiida-2010-v2.png"
   },
   {
    "id": "nissan-versa-2012",
@@ -4238,7 +4328,17 @@
    "carroceria": "Sedã",
    "imagem": "imagens/nissan-versa-2021.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-versa-2021.png"
+   "imagem_lado": "imagens/lado/nissan-versa-2021-v2.png"
+  },
+  {
+   "id": "nissan-x-trail-2015",
+   "marca": "Nissan",
+   "modelo": "X-Trail",
+   "anos": "2014 a 2021",
+   "carroceria": "SUV",
+   "imagem": "imagens/nissan-x-trail-2015.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-x-trail-2015.png"
   },
   {
    "id": "nissan-z-2023",
@@ -4699,6 +4799,16 @@
    "imagem": "imagens/renault-oroch-2023.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/renault-oroch-2023.png"
+  },
+  {
+   "id": "renault-oroch-2024",
+   "marca": "Renault",
+   "modelo": "Oroch Outsider",
+   "anos": "2023 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/renault-oroch-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/renault-oroch-2024.png"
   },
   {
    "id": "renault-sandero-2008",
@@ -5181,6 +5291,16 @@
    "imagem_lado": "imagens/lado/toyota-hilux-gr-sport-2023.png"
   },
   {
+   "id": "toyota-hilux-srx-2025",
+   "marca": "Toyota",
+   "modelo": "Hilux SRX",
+   "anos": "2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/toyota-hilux-srx-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-hilux-srx-2025.png"
+  },
+  {
    "id": "toyota-land-cruiser-300-2022",
    "marca": "Toyota",
    "modelo": "Land Cruiser 300",
@@ -5356,9 +5476,9 @@
    "modelo": "Amarok",
    "anos": "2010 a 2025",
    "carroceria": "Picape",
-   "imagem": "imagens/volkswagen-amarok-2010.png",
+   "imagem": "imagens/volkswagen-amarok-2010-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-amarok-2010.png"
+   "imagem_lado": "imagens/lado/volkswagen-amarok-2010-v2.png"
   },
   {
    "id": "volkswagen-amarok-2023",
@@ -5366,9 +5486,9 @@
    "modelo": "Amarok V6",
    "anos": "2017 a 2025",
    "carroceria": "Picape",
-   "imagem": "imagens/volkswagen-amarok-2023.png",
+   "imagem": "imagens/volkswagen-amarok-2023-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-amarok-2023.png"
+   "imagem_lado": "imagens/lado/volkswagen-amarok-2023-v2.png"
   },
   {
    "id": "volkswagen-amarok-2024",
@@ -5376,9 +5496,9 @@
    "modelo": "Amarok",
    "anos": "2023 a 2025",
    "carroceria": "Picape",
-   "imagem": "imagens/volkswagen-amarok-2024.png",
+   "imagem": "imagens/volkswagen-amarok-2024-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-amarok-2024.png"
+   "imagem_lado": "imagens/lado/volkswagen-amarok-2024-v2.png"
   },
   {
    "id": "volkswagen-amarok-highline-2015",
@@ -5406,9 +5526,9 @@
    "modelo": "Bora",
    "anos": "2000 a 2011",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-bora-2000.png",
+   "imagem": "imagens/volkswagen-bora-2000-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-bora-2000.png"
+   "imagem_lado": "imagens/lado/volkswagen-bora-2000-v2.png"
   },
   {
    "id": "volkswagen-brasilia-1977",
@@ -5428,7 +5548,7 @@
    "carroceria": "Hatch",
    "imagem": "imagens/volkswagen-crossfox-2010.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-crossfox-2010.png"
+   "imagem_lado": "imagens/lado/volkswagen-crossfox-2010-v2.png"
   },
   {
    "id": "volkswagen-fox-2004",
@@ -5436,9 +5556,9 @@
    "modelo": "Fox",
    "anos": "2004 a 2009",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-fox-2004.png",
+   "imagem": "imagens/volkswagen-fox-2004-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-fox-2004.png"
+   "imagem_lado": "imagens/lado/volkswagen-fox-2004-v2.png"
   },
   {
    "id": "volkswagen-fox-2010",
@@ -5446,9 +5566,19 @@
    "modelo": "Fox",
    "anos": "2010 a 2021",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-fox-2010.png",
+   "imagem": "imagens/volkswagen-fox-2010-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-fox-2010.png"
+   "imagem_lado": "imagens/lado/volkswagen-fox-2010-v2.png"
+  },
+  {
+   "id": "volkswagen-fox-xtreme-2019",
+   "marca": "Volkswagen",
+   "modelo": "Fox Xtreme",
+   "anos": "2018 a 2021",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-fox-xtreme-2019.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-fox-xtreme-2019.png"
   },
   {
    "id": "volkswagen-fusca-1975",
@@ -5456,9 +5586,9 @@
    "modelo": "Fusca",
    "anos": "1959 a 1996",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-fusca-1975.png",
+   "imagem": "imagens/volkswagen-fusca-1975-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-fusca-1975.png"
+   "imagem_lado": "imagens/lado/volkswagen-fusca-1975-v2.png"
   },
   {
    "id": "volkswagen-fusca-2013",
@@ -5466,9 +5596,19 @@
    "modelo": "Fusca (The Beetle)",
    "anos": "2012 a 2019",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-fusca-2013.png",
+   "imagem": "imagens/volkswagen-fusca-2013-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-fusca-2013.png"
+   "imagem_lado": "imagens/lado/volkswagen-fusca-2013-v2.png"
+  },
+  {
+   "id": "volkswagen-gol-g1-1985",
+   "marca": "Volkswagen",
+   "modelo": "Gol G1",
+   "anos": "1980 a 1986",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-gol-g1-1985.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-gol-g1-1985.png"
   },
   {
    "id": "volkswagen-gol-g2-1996",
@@ -5476,9 +5616,9 @@
    "modelo": "Gol G2",
    "anos": "1995 a 1999",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-g2-1996.png",
+   "imagem": "imagens/volkswagen-gol-g2-1996-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-g2-1996.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-g2-1996-v2.png"
   },
   {
    "id": "volkswagen-gol-g3-2002",
@@ -5486,9 +5626,9 @@
    "modelo": "Gol G3",
    "anos": "1999 a 2005",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-g3-2002.png",
+   "imagem": "imagens/volkswagen-gol-g3-2002-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-g3-2002.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-g3-2002-v2.png"
   },
   {
    "id": "volkswagen-gol-g4",
@@ -5496,9 +5636,9 @@
    "modelo": "Gol",
    "anos": "G4 (2006 a 2014)",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-g4.png",
+   "imagem": "imagens/volkswagen-gol-g4-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-g4.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-g4-v2.png"
   },
   {
    "id": "volkswagen-gol-g5",
@@ -5506,9 +5646,19 @@
    "modelo": "Gol",
    "anos": "G5 (2009 a 2012)",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-g5.png",
+   "imagem": "imagens/volkswagen-gol-g5-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-g5.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-g5-v2.png"
+  },
+  {
+   "id": "volkswagen-gol-g5-power",
+   "marca": "Volkswagen",
+   "modelo": "Gol Power",
+   "anos": "2009 a 2012",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-gol-g5-power.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-gol-g5-power.png"
   },
   {
    "id": "volkswagen-gol-g6",
@@ -5516,9 +5666,9 @@
    "modelo": "Gol",
    "anos": "G6 (2013 a 2016)",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-g6.png",
+   "imagem": "imagens/volkswagen-gol-g6-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-g6.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-g6-v2.png"
   },
   {
    "id": "volkswagen-gol-g7",
@@ -5526,9 +5676,9 @@
    "modelo": "Gol",
    "anos": "G7/G8 (2017 a 2023)",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-g7.png",
+   "imagem": "imagens/volkswagen-gol-g7-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-g7.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-g7-v2.png"
   },
   {
    "id": "volkswagen-gol-gts-1990",
@@ -5536,9 +5686,9 @@
    "modelo": "Gol GTS",
    "anos": "1987 a 1994",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-gts-1990.png",
+   "imagem": "imagens/volkswagen-gol-gts-1990-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-gts-1990.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-gts-1990-v2.png"
   },
   {
    "id": "volkswagen-gol-quadrado-1990",
@@ -5546,9 +5696,19 @@
    "modelo": "Gol GTI",
    "anos": "1987 a 1994",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-gol-quadrado-1990.png",
+   "imagem": "imagens/volkswagen-gol-quadrado-1990-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-gol-quadrado-1990.png"
+   "imagem_lado": "imagens/lado/volkswagen-gol-quadrado-1990-v2.png"
+  },
+  {
+   "id": "volkswagen-gol-rallye-2015",
+   "marca": "Volkswagen",
+   "modelo": "Gol Rallye",
+   "anos": "2013 a 2016",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-gol-rallye-2015.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-gol-rallye-2015.png"
   },
   {
    "id": "volkswagen-golf-1999",
@@ -5556,9 +5716,9 @@
    "modelo": "Golf",
    "anos": "1999 a 2013",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-golf-1999.png",
+   "imagem": "imagens/volkswagen-golf-1999-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-golf-1999.png"
+   "imagem_lado": "imagens/lado/volkswagen-golf-1999-v2.png"
   },
   {
    "id": "volkswagen-golf-2014",
@@ -5566,9 +5726,9 @@
    "modelo": "Golf",
    "anos": "2014 a 2019",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-golf-2014.png",
+   "imagem": "imagens/volkswagen-golf-2014-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-golf-2014.png"
+   "imagem_lado": "imagens/lado/volkswagen-golf-2014-v2.png"
   },
   {
    "id": "volkswagen-golf-gti-2014",
@@ -5576,9 +5736,9 @@
    "modelo": "Golf GTI",
    "anos": "2014 a 2020",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-golf-gti-2014.png",
+   "imagem": "imagens/volkswagen-golf-gti-2014-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-golf-gti-2014.png"
+   "imagem_lado": "imagens/lado/volkswagen-golf-gti-2014-v2.png"
   },
   {
    "id": "volkswagen-golf-gti-mk2-1990",
@@ -5586,9 +5746,19 @@
    "modelo": "Golf GTI Mk2",
    "anos": "1984 a 1992",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-golf-gti-mk2-1990.png",
+   "imagem": "imagens/volkswagen-golf-gti-mk2-1990-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-golf-gti-mk2-1990.png"
+   "imagem_lado": "imagens/lado/volkswagen-golf-gti-mk2-1990-v2.png"
+  },
+  {
+   "id": "volkswagen-golf-gti-mk8-2023",
+   "marca": "Volkswagen",
+   "modelo": "Golf GTI Mk8",
+   "anos": "2021 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-golf-gti-mk8-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-golf-gti-mk8-2023.png"
   },
   {
    "id": "volkswagen-golf-mk3-1996",
@@ -5596,9 +5766,9 @@
    "modelo": "Golf Mk3",
    "anos": "1992 a 1998",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-golf-mk3-1996.png",
+   "imagem": "imagens/volkswagen-golf-mk3-1996-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-golf-mk3-1996.png"
+   "imagem_lado": "imagens/lado/volkswagen-golf-mk3-1996-v2.png"
   },
   {
    "id": "volkswagen-golf-r-2018",
@@ -5606,9 +5776,9 @@
    "modelo": "Golf R",
    "anos": "2014 a 2020",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-golf-r-2018.png",
+   "imagem": "imagens/volkswagen-golf-r-2018-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-golf-r-2018.png"
+   "imagem_lado": "imagens/lado/volkswagen-golf-r-2018-v2.png"
   },
   {
    "id": "volkswagen-golf-variant-2016",
@@ -5616,9 +5786,9 @@
    "modelo": "Golf Variant",
    "anos": "2014 a 2020",
    "carroceria": "Perua",
-   "imagem": "imagens/volkswagen-golf-variant-2016.png",
+   "imagem": "imagens/volkswagen-golf-variant-2016-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-golf-variant-2016.png"
+   "imagem_lado": "imagens/lado/volkswagen-golf-variant-2016-v2.png"
   },
   {
    "id": "volkswagen-id4-2023",
@@ -5626,9 +5796,9 @@
    "modelo": "ID.4",
    "anos": "2023 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-id4-2023.png",
+   "imagem": "imagens/volkswagen-id4-2023-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-id4-2023.png"
+   "imagem_lado": "imagens/lado/volkswagen-id4-2023-v2.png"
   },
   {
    "id": "volkswagen-jetta-2006",
@@ -5636,9 +5806,9 @@
    "modelo": "Jetta",
    "anos": "2005 a 2010",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-jetta-2006.png",
+   "imagem": "imagens/volkswagen-jetta-2006-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-jetta-2006.png"
+   "imagem_lado": "imagens/lado/volkswagen-jetta-2006-v2.png"
   },
   {
    "id": "volkswagen-jetta-2011",
@@ -5646,9 +5816,9 @@
    "modelo": "Jetta",
    "anos": "2011 a 2018",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-jetta-2011.png",
+   "imagem": "imagens/volkswagen-jetta-2011-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-jetta-2011.png"
+   "imagem_lado": "imagens/lado/volkswagen-jetta-2011-v2.png"
   },
   {
    "id": "volkswagen-jetta-2019",
@@ -5656,9 +5826,9 @@
    "modelo": "Jetta",
    "anos": "2019 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-jetta-2019.png",
+   "imagem": "imagens/volkswagen-jetta-2019-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-jetta-2019.png"
+   "imagem_lado": "imagens/lado/volkswagen-jetta-2019-v2.png"
   },
   {
    "id": "volkswagen-jetta-gli-2022",
@@ -5666,9 +5836,29 @@
    "modelo": "Jetta GLI",
    "anos": "2019 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-jetta-gli-2022.png",
+   "imagem": "imagens/volkswagen-jetta-gli-2022-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-jetta-gli-2022.png"
+   "imagem_lado": "imagens/lado/volkswagen-jetta-gli-2022-v2.png"
+  },
+  {
+   "id": "volkswagen-jetta-gli-2025",
+   "marca": "Volkswagen",
+   "modelo": "Jetta GLI (novo)",
+   "anos": "2025",
+   "carroceria": "Sedã",
+   "imagem": "imagens/volkswagen-jetta-gli-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-jetta-gli-2025.png"
+  },
+  {
+   "id": "volkswagen-kombi-1975",
+   "marca": "Volkswagen",
+   "modelo": "Kombi Clássica",
+   "anos": "1976 a 1996",
+   "carroceria": "Van",
+   "imagem": "imagens/volkswagen-kombi-1975.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-kombi-1975.png"
   },
   {
    "id": "volkswagen-kombi-2005",
@@ -5676,9 +5866,9 @@
    "modelo": "Kombi",
    "anos": "1976 a 2013",
    "carroceria": "Van",
-   "imagem": "imagens/volkswagen-kombi-2005.png",
+   "imagem": "imagens/volkswagen-kombi-2005-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-kombi-2005.png"
+   "imagem_lado": "imagens/lado/volkswagen-kombi-2005-v2.png"
   },
   {
    "id": "volkswagen-logus-1994",
@@ -5706,9 +5896,19 @@
    "modelo": "Nivus",
    "anos": "2021 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-nivus-2021.png",
+   "imagem": "imagens/volkswagen-nivus-2021-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-nivus-2021.png"
+   "imagem_lado": "imagens/lado/volkswagen-nivus-2021-v2.png"
+  },
+  {
+   "id": "volkswagen-nivus-2025",
+   "marca": "Volkswagen",
+   "modelo": "Nivus (novo)",
+   "anos": "2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/volkswagen-nivus-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-nivus-2025.png"
   },
   {
    "id": "volkswagen-parati-1998",
@@ -5716,9 +5916,9 @@
    "modelo": "Parati",
    "anos": "1996 a 2012",
    "carroceria": "Perua",
-   "imagem": "imagens/volkswagen-parati-1998.png",
+   "imagem": "imagens/volkswagen-parati-1998-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-parati-1998.png"
+   "imagem_lado": "imagens/lado/volkswagen-parati-1998-v2.png"
   },
   {
    "id": "volkswagen-parati-g3-2003",
@@ -5726,9 +5926,9 @@
    "modelo": "Parati G3",
    "anos": "1999 a 2005",
    "carroceria": "Perua",
-   "imagem": "imagens/volkswagen-parati-g3-2003.png",
+   "imagem": "imagens/volkswagen-parati-g3-2003-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-parati-g3-2003.png"
+   "imagem_lado": "imagens/lado/volkswagen-parati-g3-2003-v2.png"
   },
   {
    "id": "volkswagen-passat-1996",
@@ -5736,9 +5936,9 @@
    "modelo": "Passat",
    "anos": "1993 a 1997",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-passat-1996.png",
+   "imagem": "imagens/volkswagen-passat-1996-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-passat-1996.png"
+   "imagem_lado": "imagens/lado/volkswagen-passat-1996-v2.png"
   },
   {
    "id": "volkswagen-passat-2012",
@@ -5746,9 +5946,9 @@
    "modelo": "Passat",
    "anos": "2011 a 2015",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-passat-2012.png",
+   "imagem": "imagens/volkswagen-passat-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-passat-2012.png"
+   "imagem_lado": "imagens/lado/volkswagen-passat-2012-v2.png"
   },
   {
    "id": "volkswagen-passat-cc-2010",
@@ -5756,9 +5956,9 @@
    "modelo": "Passat CC",
    "anos": "2009 a 2016",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-passat-cc-2010.png",
+   "imagem": "imagens/volkswagen-passat-cc-2010-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-passat-cc-2010.png"
+   "imagem_lado": "imagens/lado/volkswagen-passat-cc-2010-v2.png"
   },
   {
    "id": "volkswagen-passat-ts-1980",
@@ -5771,14 +5971,24 @@
    "imagem_lado": "imagens/lado/volkswagen-passat-ts-1980-v2.png"
   },
   {
+   "id": "volkswagen-passat-variant-1999",
+   "marca": "Volkswagen",
+   "modelo": "Passat Variant",
+   "anos": "1997 a 2005",
+   "carroceria": "Perua",
+   "imagem": "imagens/volkswagen-passat-variant-1999.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-passat-variant-1999.png"
+  },
+  {
    "id": "volkswagen-pointer-1995",
    "marca": "Volkswagen",
    "modelo": "Pointer",
    "anos": "1994 a 1996",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-pointer-1995.png",
+   "imagem": "imagens/volkswagen-pointer-1995-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-pointer-1995.png"
+   "imagem_lado": "imagens/lado/volkswagen-pointer-1995-v2.png"
   },
   {
    "id": "volkswagen-polo-2003",
@@ -5786,9 +5996,9 @@
    "modelo": "Polo Hatch",
    "anos": "2003 a 2014",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-polo-2003.png",
+   "imagem": "imagens/volkswagen-polo-2003-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-polo-2003.png"
+   "imagem_lado": "imagens/lado/volkswagen-polo-2003-v2.png"
   },
   {
    "id": "volkswagen-polo-2018",
@@ -5796,9 +6006,9 @@
    "modelo": "Polo",
    "anos": "2018 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-polo-2018.png",
+   "imagem": "imagens/volkswagen-polo-2018-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-polo-2018.png"
+   "imagem_lado": "imagens/lado/volkswagen-polo-2018-v2.png"
   },
   {
    "id": "volkswagen-polo-gts-2021",
@@ -5806,9 +6016,19 @@
    "modelo": "Polo GTS",
    "anos": "2020 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-polo-gts-2021.png",
+   "imagem": "imagens/volkswagen-polo-gts-2021-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-polo-gts-2021.png"
+   "imagem_lado": "imagens/lado/volkswagen-polo-gts-2021-v2.png"
+  },
+  {
+   "id": "volkswagen-polo-highline-2024",
+   "marca": "Volkswagen",
+   "modelo": "Polo Highline",
+   "anos": "2023 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-polo-highline-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-polo-highline-2024.png"
   },
   {
    "id": "volkswagen-polo-sedan-2010",
@@ -5816,9 +6036,9 @@
    "modelo": "Polo Sedan",
    "anos": "2003 a 2014",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-polo-sedan-2010.png",
+   "imagem": "imagens/volkswagen-polo-sedan-2010-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-polo-sedan-2010.png"
+   "imagem_lado": "imagens/lado/volkswagen-polo-sedan-2010-v2.png"
   },
   {
    "id": "volkswagen-polo-track-2024",
@@ -5826,9 +6046,9 @@
    "modelo": "Polo Track",
    "anos": "2023 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-polo-track-2024.png",
+   "imagem": "imagens/volkswagen-polo-track-2024-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-polo-track-2024.png"
+   "imagem_lado": "imagens/lado/volkswagen-polo-track-2024-v2.png"
   },
   {
    "id": "volkswagen-santana-1995",
@@ -5836,9 +6056,9 @@
    "modelo": "Santana",
    "anos": "1991 a 2006",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-santana-1995.png",
+   "imagem": "imagens/volkswagen-santana-1995-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-santana-1995.png"
+   "imagem_lado": "imagens/lado/volkswagen-santana-1995-v2.png"
   },
   {
    "id": "volkswagen-santana-quantum-1995",
@@ -5846,9 +6066,9 @@
    "modelo": "Santana Quantum",
    "anos": "1985 a 2002",
    "carroceria": "Perua",
-   "imagem": "imagens/volkswagen-santana-quantum-1995.png",
+   "imagem": "imagens/volkswagen-santana-quantum-1995-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-santana-quantum-1995.png"
+   "imagem_lado": "imagens/lado/volkswagen-santana-quantum-1995-v2.png"
   },
   {
    "id": "volkswagen-saveiro-1998",
@@ -5856,9 +6076,9 @@
    "modelo": "Saveiro",
    "anos": "1997 a 2005",
    "carroceria": "Picape",
-   "imagem": "imagens/volkswagen-saveiro-1998.png",
+   "imagem": "imagens/volkswagen-saveiro-1998-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-saveiro-1998.png"
+   "imagem_lado": "imagens/lado/volkswagen-saveiro-1998-v2.png"
   },
   {
    "id": "volkswagen-saveiro-2007",
@@ -5866,9 +6086,9 @@
    "modelo": "Saveiro",
    "anos": "2006 a 2009",
    "carroceria": "Picape",
-   "imagem": "imagens/volkswagen-saveiro-2007.png",
+   "imagem": "imagens/volkswagen-saveiro-2007-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-saveiro-2007.png"
+   "imagem_lado": "imagens/lado/volkswagen-saveiro-2007-v2.png"
   },
   {
    "id": "volkswagen-saveiro-2010",
@@ -5876,9 +6096,19 @@
    "modelo": "Saveiro",
    "anos": "2010 a 2023",
    "carroceria": "Picape",
-   "imagem": "imagens/volkswagen-saveiro-2010.png",
+   "imagem": "imagens/volkswagen-saveiro-2010-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-saveiro-2010.png"
+   "imagem_lado": "imagens/lado/volkswagen-saveiro-2010-v2.png"
+  },
+  {
+   "id": "volkswagen-saveiro-2024",
+   "marca": "Volkswagen",
+   "modelo": "Saveiro Robust",
+   "anos": "2023 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/volkswagen-saveiro-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-saveiro-2024.png"
   },
   {
    "id": "volkswagen-saveiro-cross-2015",
@@ -5886,9 +6116,9 @@
    "modelo": "Saveiro Cross",
    "anos": "2014 a 2023",
    "carroceria": "Picape",
-   "imagem": "imagens/volkswagen-saveiro-cross-2015.png",
+   "imagem": "imagens/volkswagen-saveiro-cross-2015-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-saveiro-cross-2015.png"
+   "imagem_lado": "imagens/lado/volkswagen-saveiro-cross-2015-v2.png"
   },
   {
    "id": "volkswagen-saveiro-cross-2024",
@@ -5906,9 +6136,9 @@
    "modelo": "Scirocco",
    "anos": "2008 a 2017",
    "carroceria": "Cupê",
-   "imagem": "imagens/volkswagen-scirocco-2012.png",
+   "imagem": "imagens/volkswagen-scirocco-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-scirocco-2012.png"
+   "imagem_lado": "imagens/lado/volkswagen-scirocco-2012-v2.png"
   },
   {
    "id": "volkswagen-sp2-1973",
@@ -5926,9 +6156,9 @@
    "modelo": "SpaceFox",
    "anos": "2006 a 2018",
    "carroceria": "Perua",
-   "imagem": "imagens/volkswagen-spacefox-2012.png",
+   "imagem": "imagens/volkswagen-spacefox-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-spacefox-2012.png"
+   "imagem_lado": "imagens/lado/volkswagen-spacefox-2012-v2.png"
   },
   {
    "id": "volkswagen-t-cross-2020",
@@ -5936,9 +6166,9 @@
    "modelo": "T-Cross",
    "anos": "2020 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-t-cross-2020.png",
+   "imagem": "imagens/volkswagen-t-cross-2020-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-t-cross-2020.png"
+   "imagem_lado": "imagens/lado/volkswagen-t-cross-2020-v2.png"
   },
   {
    "id": "volkswagen-t-cross-2025",
@@ -5946,9 +6176,9 @@
    "modelo": "T-Cross",
    "anos": "2025",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-t-cross-2025.png",
+   "imagem": "imagens/volkswagen-t-cross-2025-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-t-cross-2025.png"
+   "imagem_lado": "imagens/lado/volkswagen-t-cross-2025-v2.png"
   },
   {
    "id": "volkswagen-taos-2021",
@@ -5956,9 +6186,19 @@
    "modelo": "Taos",
    "anos": "2021 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-taos-2021.png",
+   "imagem": "imagens/volkswagen-taos-2021-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-taos-2021.png"
+   "imagem_lado": "imagens/lado/volkswagen-taos-2021-v2.png"
+  },
+  {
+   "id": "volkswagen-taos-2025",
+   "marca": "Volkswagen",
+   "modelo": "Taos (novo)",
+   "anos": "2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/volkswagen-taos-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-taos-2025.png"
   },
   {
    "id": "volkswagen-tera-2025",
@@ -5966,9 +6206,9 @@
    "modelo": "Tera",
    "anos": "2025",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-tera-2025.png",
+   "imagem": "imagens/volkswagen-tera-2025-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-tera-2025.png"
+   "imagem_lado": "imagens/lado/volkswagen-tera-2025-v2.png"
   },
   {
    "id": "volkswagen-tiguan-2018",
@@ -5976,9 +6216,9 @@
    "modelo": "Tiguan",
    "anos": "2018 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-tiguan-2018.png",
+   "imagem": "imagens/volkswagen-tiguan-2018-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-tiguan-2018.png"
+   "imagem_lado": "imagens/lado/volkswagen-tiguan-2018-v2.png"
   },
   {
    "id": "volkswagen-tiguan-allspace-2022",
@@ -5986,9 +6226,9 @@
    "modelo": "Tiguan Allspace",
    "anos": "2018 a 2024",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-tiguan-allspace-2022.png",
+   "imagem": "imagens/volkswagen-tiguan-allspace-2022-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-tiguan-allspace-2022.png"
+   "imagem_lado": "imagens/lado/volkswagen-tiguan-allspace-2022-v2.png"
   },
   {
    "id": "volkswagen-touareg-2012",
@@ -5996,9 +6236,9 @@
    "modelo": "Touareg",
    "anos": "2011 a 2018",
    "carroceria": "SUV",
-   "imagem": "imagens/volkswagen-touareg-2012.png",
+   "imagem": "imagens/volkswagen-touareg-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-touareg-2012.png"
+   "imagem_lado": "imagens/lado/volkswagen-touareg-2012-v2.png"
   },
   {
    "id": "volkswagen-up-2014",
@@ -6006,9 +6246,19 @@
    "modelo": "up!",
    "anos": "2014 a 2021",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-up-2014.png",
+   "imagem": "imagens/volkswagen-up-2014-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-up-2014.png"
+   "imagem_lado": "imagens/lado/volkswagen-up-2014-v2.png"
+  },
+  {
+   "id": "volkswagen-up-tsi-2017",
+   "marca": "Volkswagen",
+   "modelo": "up! TSI",
+   "anos": "2016 a 2021",
+   "carroceria": "Hatch",
+   "imagem": "imagens/volkswagen-up-tsi-2017.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-up-tsi-2017.png"
   },
   {
    "id": "volkswagen-variant-1975",
@@ -6026,9 +6276,19 @@
    "modelo": "Virtus",
    "anos": "2018 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-virtus-2018.png",
+   "imagem": "imagens/volkswagen-virtus-2018-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-virtus-2018.png"
+   "imagem_lado": "imagens/lado/volkswagen-virtus-2018-v2.png"
+  },
+  {
+   "id": "volkswagen-virtus-2024",
+   "marca": "Volkswagen",
+   "modelo": "Virtus (novo)",
+   "anos": "2023 a 2025",
+   "carroceria": "Sedã",
+   "imagem": "imagens/volkswagen-virtus-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-virtus-2024.png"
   },
   {
    "id": "volkswagen-virtus-gts-2023",
@@ -6036,9 +6296,9 @@
    "modelo": "Virtus GTS",
    "anos": "2022 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-virtus-gts-2023.png",
+   "imagem": "imagens/volkswagen-virtus-gts-2023-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-virtus-gts-2023.png"
+   "imagem_lado": "imagens/lado/volkswagen-virtus-gts-2023-v2.png"
   },
   {
    "id": "volkswagen-voyage-1990",
@@ -6046,9 +6306,9 @@
    "modelo": "Voyage (quadrado)",
    "anos": "1981 a 1996",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-voyage-1990.png",
+   "imagem": "imagens/volkswagen-voyage-1990-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-voyage-1990.png"
+   "imagem_lado": "imagens/lado/volkswagen-voyage-1990-v2.png"
   },
   {
    "id": "volkswagen-voyage-g5",
@@ -6066,7 +6326,7 @@
    "modelo": "Voyage",
    "anos": "G7 (2017 a 2023)",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-voyage-g7.png",
+   "imagem": "imagens/volkswagen-voyage-g7-v2.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/volkswagen-voyage-g7.png"
   },
