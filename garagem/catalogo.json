@@ -898,8 +898,7 @@
    "anos": "1975 a 1992",
    "carroceria": "Cupê",
    "imagem": "imagens/chevrolet-opala-comodoro-1980.png",
-   "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-opala-comodoro-1980.png"
+   "troca_cor": true
   },
   {
    "id": "chevrolet-opala-diplomata-1988",
@@ -5470,8 +5469,7 @@
    "anos": "1993 a 1997",
    "carroceria": "Sedã",
    "imagem": "imagens/volkswagen-logus-1994.png",
-   "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-logus-1994.png"
+   "troca_cor": true
   },
   {
    "id": "volkswagen-new-beetle-2008",
@@ -5690,8 +5688,7 @@
    "anos": "1972 a 1976",
    "carroceria": "Cupê",
    "imagem": "imagens/volkswagen-sp2-1973.png",
-   "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-sp2-1973.png"
+   "troca_cor": true
   },
   {
    "id": "volkswagen-spacefox-2012",
