@@ -3585,9 +3585,9 @@
    "modelo": "L200 Triton HPE-S",
    "anos": "2026",
    "carroceria": "Picape",
-   "imagem": "imagens/mitsubishi-l200-triton-hpe-s-2026.png",
+   "imagem": "imagens/mitsubishi-l200-triton-hpe-s-2026-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/mitsubishi-l200-triton-hpe-s-2026.png"
+   "imagem_lado": "imagens/lado/mitsubishi-l200-triton-hpe-s-2026-v2.png"
   },
   {
    "id": "mitsubishi-l200-triton-outdoor-2021",
@@ -3625,9 +3625,9 @@
    "modelo": "L200 Triton Savana",
    "anos": "2026",
    "carroceria": "Picape",
-   "imagem": "imagens/mitsubishi-l200-triton-savana-2026.png",
+   "imagem": "imagens/mitsubishi-l200-triton-savana-2026-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/mitsubishi-l200-triton-savana-2026.png"
+   "imagem_lado": "imagens/lado/mitsubishi-l200-triton-savana-2026-v2.png"
   },
   {
    "id": "mitsubishi-l200-triton-sport-hpe-s-2021",
@@ -3805,9 +3805,9 @@
    "modelo": "Pajero Sport",
    "anos": "2026",
    "carroceria": "SUV",
-   "imagem": "imagens/mitsubishi-pajero-sport-2026.png",
+   "imagem": "imagens/mitsubishi-pajero-sport-2026-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/mitsubishi-pajero-sport-2026.png"
+   "imagem_lado": "imagens/lado/mitsubishi-pajero-sport-2026-v2.png"
   },
   {
    "id": "mitsubishi-pajero-tr4-2003",
