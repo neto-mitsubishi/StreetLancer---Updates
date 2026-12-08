@@ -1,5 +1,5 @@
 {
- "versao": 22,
+ "versao": 23,
  "carros": [
   {
    "id": "audi-a1-2012",
@@ -157,9 +157,9 @@
    "modelo": "320i E90",
    "anos": "2005 a 2012",
    "carroceria": "Sedã",
-   "imagem": "imagens/bmw-320i-e90-2008.png",
+   "imagem": "imagens/bmw-320i-e90-2008-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/bmw-320i-e90-2008.png"
+   "imagem_lado": "imagens/lado/bmw-320i-e90-2008-v2.png"
   },
   {
    "id": "bmw-330i-e46-2002",
@@ -332,6 +332,16 @@
    "imagem_lado": "imagens/lado/byd-seal-2024.png"
   },
   {
+   "id": "byd-shark-2025",
+   "marca": "BYD",
+   "modelo": "Shark",
+   "anos": "2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/byd-shark-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/byd-shark-2025.png"
+  },
+  {
    "id": "byd-song-plus-2023",
    "marca": "BYD",
    "modelo": "Song Plus",
@@ -357,9 +367,9 @@
    "modelo": "Tan",
    "anos": "2022 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/byd-tan-2022.png",
+   "imagem": "imagens/byd-tan-2022-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/byd-tan-2022.png"
+   "imagem_lado": "imagens/lado/byd-tan-2022-v2.png"
   },
   {
    "id": "byd-yuan-plus-2023",
@@ -367,9 +377,9 @@
    "modelo": "Yuan Plus",
    "anos": "2023 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/byd-yuan-plus-2023.png",
+   "imagem": "imagens/byd-yuan-plus-2023-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/byd-yuan-plus-2023.png"
+   "imagem_lado": "imagens/lado/byd-yuan-plus-2023-v2.png"
   },
   {
    "id": "caoa-chery-arrizo-6-2020",
@@ -377,9 +387,9 @@
    "modelo": "Arrizo 6",
    "anos": "2019 a 2024",
    "carroceria": "Sedã",
-   "imagem": "imagens/caoa-chery-arrizo-6-2020.png",
+   "imagem": "imagens/caoa-chery-arrizo-6-2020-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/caoa-chery-arrizo-6-2020.png"
+   "imagem_lado": "imagens/lado/caoa-chery-arrizo-6-2020-v2.png"
   },
   {
    "id": "caoa-chery-tiggo-2-2018",
@@ -387,9 +397,9 @@
    "modelo": "Tiggo 2",
    "anos": "2017 a 2022",
    "carroceria": "SUV",
-   "imagem": "imagens/caoa-chery-tiggo-2-2018.png",
+   "imagem": "imagens/caoa-chery-tiggo-2-2018-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/caoa-chery-tiggo-2-2018.png"
+   "imagem_lado": "imagens/lado/caoa-chery-tiggo-2-2018-v2.png"
   },
   {
    "id": "caoa-chery-tiggo-5x-2020",
@@ -412,14 +422,24 @@
    "imagem_lado": "imagens/lado/caoa-chery-tiggo-7-2022.png"
   },
   {
+   "id": "caoa-chery-tiggo-7-pro-2024",
+   "marca": "Caoa Chery",
+   "modelo": "Tiggo 7 Pro",
+   "anos": "2023 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/caoa-chery-tiggo-7-pro-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/caoa-chery-tiggo-7-pro-2024.png"
+  },
+  {
    "id": "caoa-chery-tiggo-8-2022",
    "marca": "Caoa Chery",
    "modelo": "Tiggo 8",
    "anos": "2022 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/caoa-chery-tiggo-8-2022.png",
+   "imagem": "imagens/caoa-chery-tiggo-8-2022-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/caoa-chery-tiggo-8-2022.png"
+   "imagem_lado": "imagens/lado/caoa-chery-tiggo-8-2022-v2.png"
   },
   {
    "id": "chevrolet-agile-2011",
@@ -447,9 +467,9 @@
    "modelo": "Astra Hatch",
    "anos": "1999 a 2011",
    "carroceria": "Hatch",
-   "imagem": "imagens/chevrolet-astra-hatch-1999.png",
+   "imagem": "imagens/chevrolet-astra-hatch-1999-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-astra-hatch-1999.png"
+   "imagem_lado": "imagens/lado/chevrolet-astra-hatch-1999-v2.png"
   },
   {
    "id": "chevrolet-blazer-2000",
@@ -487,9 +507,9 @@
    "modelo": "Camaro",
    "anos": "1967 a 1969",
    "carroceria": "Cupê",
-   "imagem": "imagens/chevrolet-camaro-1969.png",
+   "imagem": "imagens/chevrolet-camaro-1969-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-camaro-1969.png"
+   "imagem_lado": "imagens/lado/chevrolet-camaro-1969-v2.png"
   },
   {
    "id": "chevrolet-camaro-2010",
@@ -537,9 +557,9 @@
    "modelo": "Caravan",
    "anos": "1975 a 1992",
    "carroceria": "Perua",
-   "imagem": "imagens/chevrolet-caravan-1980.png",
+   "imagem": "imagens/chevrolet-caravan-1980-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-caravan-1980.png"
+   "imagem_lado": "imagens/lado/chevrolet-caravan-1980-v2.png"
   },
   {
    "id": "chevrolet-celta-2007",
@@ -577,9 +597,9 @@
    "modelo": "Chevette Hatch",
    "anos": "1979 a 1987",
    "carroceria": "Hatch",
-   "imagem": "imagens/chevrolet-chevette-hatch-1985.png",
+   "imagem": "imagens/chevrolet-chevette-hatch-1985-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-chevette-hatch-1985.png"
+   "imagem_lado": "imagens/lado/chevrolet-chevette-hatch-1985-v2.png"
   },
   {
    "id": "chevrolet-classic-2010",
@@ -587,9 +607,9 @@
    "modelo": "Classic",
    "anos": "2003 a 2016",
    "carroceria": "Sedã",
-   "imagem": "imagens/chevrolet-classic-2010.png",
+   "imagem": "imagens/chevrolet-classic-2010-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-classic-2010.png"
+   "imagem_lado": "imagens/lado/chevrolet-classic-2010-v2.png"
   },
   {
    "id": "chevrolet-cobalt-2012",
@@ -882,6 +902,16 @@
    "imagem_lado": "imagens/lado/chevrolet-onix-plus-2020.png"
   },
   {
+   "id": "chevrolet-onix-rs-2024",
+   "marca": "Chevrolet",
+   "modelo": "Onix RS",
+   "anos": "2023 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/chevrolet-onix-rs-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-onix-rs-2024.png"
+  },
+  {
    "id": "chevrolet-opala-1979",
    "marca": "Chevrolet",
    "modelo": "Opala SS",
@@ -897,8 +927,9 @@
    "modelo": "Opala Comodoro",
    "anos": "1975 a 1992",
    "carroceria": "Cupê",
-   "imagem": "imagens/chevrolet-opala-comodoro-1980.png",
-   "troca_cor": true
+   "imagem": "imagens/chevrolet-opala-comodoro-1980-v2.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-opala-comodoro-1980-v2.png"
   },
   {
    "id": "chevrolet-opala-diplomata-1988",
@@ -966,9 +997,9 @@
    "modelo": "Silverado",
    "anos": "1997 a 2001",
    "carroceria": "Picape",
-   "imagem": "imagens/chevrolet-silverado-1998.png",
+   "imagem": "imagens/chevrolet-silverado-1998-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-silverado-1998.png"
+   "imagem_lado": "imagens/lado/chevrolet-silverado-1998-v2.png"
   },
   {
    "id": "chevrolet-silverado-2019",
@@ -1049,6 +1080,16 @@
    "imagem": "imagens/chevrolet-tracker-2021.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/chevrolet-tracker-2021.png"
+  },
+  {
+   "id": "chevrolet-tracker-rs-2025",
+   "marca": "Chevrolet",
+   "modelo": "Tracker RS",
+   "anos": "2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/chevrolet-tracker-rs-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-tracker-rs-2025.png"
   },
   {
    "id": "chevrolet-trailblazer-2013",
@@ -1186,9 +1227,9 @@
    "modelo": "C4 Lounge",
    "anos": "2013 a 2020",
    "carroceria": "Sedã",
-   "imagem": "imagens/citroen-c4-lounge-2014.png",
+   "imagem": "imagens/citroen-c4-lounge-2014-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/citroen-c4-lounge-2014.png"
+   "imagem_lado": "imagens/lado/citroen-c4-lounge-2014-v2.png"
   },
   {
    "id": "citroen-c4-picasso-2010",
@@ -1226,9 +1267,9 @@
    "modelo": "Xsara",
    "anos": "1997 a 2004",
    "carroceria": "Hatch",
-   "imagem": "imagens/citroen-xsara-vts-2001.png",
+   "imagem": "imagens/citroen-xsara-vts-2001-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/citroen-xsara-vts-2001.png"
+   "imagem_lado": "imagens/lado/citroen-xsara-vts-2001-v2.png"
   },
   {
    "id": "dodge-challenger-2015",
@@ -1346,9 +1387,9 @@
    "modelo": "Brava",
    "anos": "1999 a 2003",
    "carroceria": "Hatch",
-   "imagem": "imagens/fiat-brava-2001.png",
+   "imagem": "imagens/fiat-brava-2001-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/fiat-brava-2001.png"
+   "imagem_lado": "imagens/lado/fiat-brava-2001-v2.png"
   },
   {
    "id": "fiat-bravo-2012",
@@ -1496,9 +1537,9 @@
    "modelo": "Palio",
    "anos": "1996 a 2003",
    "carroceria": "Hatch",
-   "imagem": "imagens/fiat-palio-1996.png",
+   "imagem": "imagens/fiat-palio-1996-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/fiat-palio-1996.png"
+   "imagem_lado": "imagens/lado/fiat-palio-1996-v2.png"
   },
   {
    "id": "fiat-palio-2012",
@@ -1536,8 +1577,9 @@
    "modelo": "Prêmio",
    "anos": "1985 a 1995",
    "carroceria": "Sedã",
-   "imagem": "imagens/fiat-premio-1990.png",
-   "troca_cor": true
+   "imagem": "imagens/fiat-premio-1990-v2.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-premio-1990-v2.png"
   },
   {
    "id": "fiat-pulse-2022",
@@ -1585,9 +1627,9 @@
    "modelo": "Siena",
    "anos": "2008 a 2012",
    "carroceria": "Sedã",
-   "imagem": "imagens/fiat-siena-2008.png",
+   "imagem": "imagens/fiat-siena-2008-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/fiat-siena-2008.png"
+   "imagem_lado": "imagens/lado/fiat-siena-2008-v2.png"
   },
   {
    "id": "fiat-stilo-2008",
@@ -1595,9 +1637,9 @@
    "modelo": "Stilo",
    "anos": "2002 a 2010",
    "carroceria": "Hatch",
-   "imagem": "imagens/fiat-stilo-2008.png",
+   "imagem": "imagens/fiat-stilo-2008-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/fiat-stilo-2008.png"
+   "imagem_lado": "imagens/lado/fiat-stilo-2008-v2.png"
   },
   {
    "id": "fiat-strada-2004",
@@ -1638,6 +1680,16 @@
    "imagem": "imagens/fiat-strada-adventure-2013.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/fiat-strada-adventure-2013.png"
+  },
+  {
+   "id": "fiat-strada-ranch-2024",
+   "marca": "Fiat",
+   "modelo": "Strada Ranch",
+   "anos": "2023 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/fiat-strada-ranch-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-strada-ranch-2024.png"
   },
   {
    "id": "fiat-tempra-1995",
@@ -1690,6 +1742,16 @@
    "imagem_lado": "imagens/lado/fiat-toro-2022.png"
   },
   {
+   "id": "fiat-toro-ultra-2023",
+   "marca": "Fiat",
+   "modelo": "Toro Ultra",
+   "anos": "2022 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/fiat-toro-ultra-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-toro-ultra-2023.png"
+  },
+  {
    "id": "fiat-uno-2011",
    "marca": "Fiat",
    "modelo": "Uno",
@@ -1718,6 +1780,16 @@
    "imagem": "imagens/fiat-uno-mille-1995.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/fiat-uno-mille-1995.png"
+  },
+  {
+   "id": "fiat-uno-sporting-2016",
+   "marca": "Fiat",
+   "modelo": "Uno Sporting",
+   "anos": "2014 a 2020",
+   "carroceria": "Hatch",
+   "imagem": "imagens/fiat-uno-sporting-2016.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-uno-sporting-2016.png"
   },
   {
    "id": "fiat-uno-turbo-1994",
@@ -1825,9 +1897,9 @@
    "modelo": "EcoSport",
    "anos": "2013 a 2021",
    "carroceria": "SUV",
-   "imagem": "imagens/ford-ecosport-2013.png",
+   "imagem": "imagens/ford-ecosport-2013-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/ford-ecosport-2013.png"
+   "imagem_lado": "imagens/lado/ford-ecosport-2013-v2.png"
   },
   {
    "id": "ford-ecosport-2018",
@@ -1875,9 +1947,9 @@
    "modelo": "Escort Zetec",
    "anos": "1997 a 2003",
    "carroceria": "Hatch",
-   "imagem": "imagens/ford-escort-zetec-2000.png",
+   "imagem": "imagens/ford-escort-zetec-2000-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/ford-escort-zetec-2000.png"
+   "imagem_lado": "imagens/lado/ford-escort-zetec-2000-v2.png"
   },
   {
    "id": "ford-explorer-2012",
@@ -2025,9 +2097,9 @@
    "modelo": "Fusion",
    "anos": "2013 a 2020",
    "carroceria": "Sedã",
-   "imagem": "imagens/ford-fusion-2013.png",
+   "imagem": "imagens/ford-fusion-2013-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/ford-fusion-2013.png"
+   "imagem_lado": "imagens/lado/ford-fusion-2013-v2.png"
   },
   {
    "id": "ford-galaxie-1972",
@@ -2080,6 +2152,16 @@
    "imagem_lado": "imagens/lado/ford-ka-freestyle-2019.png"
   },
   {
+   "id": "ford-ka-se-2020",
+   "marca": "Ford",
+   "modelo": "Ka SE",
+   "anos": "2019 a 2021",
+   "carroceria": "Hatch",
+   "imagem": "imagens/ford-ka-se-2020.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-ka-se-2020.png"
+  },
+  {
    "id": "ford-ka-sedan-2015",
    "marca": "Ford",
    "modelo": "Ka Sedan",
@@ -2108,6 +2190,16 @@
    "imagem": "imagens/ford-maverick-2022.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/ford-maverick-2022.png"
+  },
+  {
+   "id": "ford-maverick-lariat-2023",
+   "marca": "Ford",
+   "modelo": "Maverick Lariat",
+   "anos": "2022 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/ford-maverick-lariat-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-maverick-lariat-2023.png"
   },
   {
    "id": "ford-mustang-1967",
@@ -2185,9 +2277,9 @@
    "modelo": "Ranger",
    "anos": "1998 a 2012",
    "carroceria": "Picape",
-   "imagem": "imagens/ford-ranger-1998.png",
+   "imagem": "imagens/ford-ranger-1998-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/ford-ranger-1998.png"
+   "imagem_lado": "imagens/lado/ford-ranger-1998-v2.png"
   },
   {
    "id": "ford-ranger-2013",
@@ -2280,6 +2372,16 @@
    "imagem_lado": "imagens/lado/gwm-ora-03-2023.png"
   },
   {
+   "id": "gwm-poer-2025",
+   "marca": "GWM",
+   "modelo": "Poer",
+   "anos": "2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/gwm-poer-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/gwm-poer-2025.png"
+  },
+  {
    "id": "honda-accord-2008",
    "marca": "Honda",
    "modelo": "Accord",
@@ -2325,9 +2427,9 @@
    "modelo": "City",
    "anos": "2021 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/honda-city-2021.png",
+   "imagem": "imagens/honda-city-2021-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/honda-city-2021.png"
+   "imagem_lado": "imagens/lado/honda-city-2021-v2.png"
   },
   {
    "id": "honda-city-2026",
@@ -2415,9 +2517,9 @@
    "modelo": "Civic Si",
    "anos": "2007 a 2011",
    "carroceria": "Sedã",
-   "imagem": "imagens/honda-civic-si-2007.png",
+   "imagem": "imagens/honda-civic-si-2007-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/honda-civic-si-2007.png"
+   "imagem_lado": "imagens/lado/honda-civic-si-2007-v2.png"
   },
   {
    "id": "honda-civic-si-2017",
@@ -2530,6 +2632,16 @@
    "imagem_lado": "imagens/lado/honda-hr-v-2023.png"
   },
   {
+   "id": "honda-hr-v-advance-2023",
+   "marca": "Honda",
+   "modelo": "HR-V Advance",
+   "anos": "2023 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/honda-hr-v-advance-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-hr-v-advance-2023.png"
+  },
+  {
    "id": "honda-integra-type-r-1998",
    "marca": "Honda",
    "modelo": "Integra Type R",
@@ -2595,9 +2707,9 @@
    "modelo": "ZR-V",
    "anos": "2023 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/honda-zr-v-2025.png",
+   "imagem": "imagens/honda-zr-v-2025-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/honda-zr-v-2025.png"
+   "imagem_lado": "imagens/lado/honda-zr-v-2025-v2.png"
   },
   {
    "id": "hyundai-azera-2012",
@@ -2628,6 +2740,16 @@
    "imagem": "imagens/hyundai-creta-2022.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/hyundai-creta-2022.png"
+  },
+  {
+   "id": "hyundai-creta-n-line-2025",
+   "marca": "Hyundai",
+   "modelo": "Creta N Line",
+   "anos": "2024 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/hyundai-creta-n-line-2025.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hyundai-creta-n-line-2025.png"
   },
   {
    "id": "hyundai-elantra-2012",
@@ -2715,9 +2837,9 @@
    "modelo": "HR",
    "anos": "2005 a 2025",
    "carroceria": "Caminhão leve",
-   "imagem": "imagens/hyundai-hr-2015.png",
+   "imagem": "imagens/hyundai-hr-2015-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/hyundai-hr-2015.png"
+   "imagem_lado": "imagens/lado/hyundai-hr-2015-v2.png"
   },
   {
    "id": "hyundai-i30-2009",
@@ -2845,9 +2967,9 @@
    "modelo": "Veloster",
    "anos": "2012 a 2017",
    "carroceria": "Hatch",
-   "imagem": "imagens/hyundai-veloster-2012.png",
+   "imagem": "imagens/hyundai-veloster-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/hyundai-veloster-2012.png"
+   "imagem_lado": "imagens/lado/hyundai-veloster-2012-v2.png"
   },
   {
    "id": "hyundai-veloster-n-2020",
@@ -2888,6 +3010,15 @@
    "imagem": "imagens/jeep-commander-2022.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/jeep-commander-2022.png"
+  },
+  {
+   "id": "jeep-commander-overland-2023",
+   "marca": "Jeep",
+   "modelo": "Commander Overland",
+   "anos": "2022 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/jeep-commander-overland-2023.png",
+   "troca_cor": true
   },
   {
    "id": "jeep-compass-2017",
@@ -2965,9 +3096,9 @@
    "modelo": "Bongo",
    "anos": "2012 a 2025",
    "carroceria": "Caminhão leve",
-   "imagem": "imagens/kia-bongo-2015.png",
+   "imagem": "imagens/kia-bongo-2015-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/kia-bongo-2015.png"
+   "imagem_lado": "imagens/lado/kia-bongo-2015-v2.png"
   },
   {
    "id": "kia-carnival-2022",
@@ -3135,9 +3266,9 @@
    "modelo": "Urus",
    "anos": "2018 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/lamborghini-urus-2019.png",
+   "imagem": "imagens/lamborghini-urus-2019-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/lamborghini-urus-2019.png"
+   "imagem_lado": "imagens/lado/lamborghini-urus-2019-v2.png"
   },
   {
    "id": "land-rover-defender-2020",
@@ -3175,9 +3306,9 @@
    "modelo": "Range Rover Sport",
    "anos": "2013 a 2022",
    "carroceria": "SUV",
-   "imagem": "imagens/land-rover-range-rover-sport-2014.png",
+   "imagem": "imagens/land-rover-range-rover-sport-2014-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/land-rover-range-rover-sport-2014.png"
+   "imagem_lado": "imagens/lado/land-rover-range-rover-sport-2014-v2.png"
   },
   {
    "id": "mazda-3-2010",
@@ -3285,9 +3416,9 @@
    "modelo": "Sprinter",
    "anos": "2019 a 2025",
    "carroceria": "Van",
-   "imagem": "imagens/mercedes-benz-sprinter-2019.png",
+   "imagem": "imagens/mercedes-benz-sprinter-2019-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/mercedes-benz-sprinter-2019.png"
+   "imagem_lado": "imagens/lado/mercedes-benz-sprinter-2019-v2.png"
   },
   {
    "id": "mercedes-c-class-2015",
@@ -3420,6 +3551,16 @@
    "imagem_lado": "imagens/lado/mitsubishi-asx-2020.png"
   },
   {
+   "id": "mitsubishi-asx-hpe-2021",
+   "marca": "Mitsubishi",
+   "modelo": "ASX HPE",
+   "anos": "2020 a 2024",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-asx-hpe-2021.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-asx-hpe-2021.png"
+  },
+  {
    "id": "mitsubishi-colt-2005",
    "marca": "Mitsubishi",
    "modelo": "Colt",
@@ -3468,6 +3609,16 @@
    "imagem": "imagens/mitsubishi-eclipse-cross-2018.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/mitsubishi-eclipse-cross-2018.png"
+  },
+  {
+   "id": "mitsubishi-eclipse-cross-hpe-s-2022",
+   "marca": "Mitsubishi",
+   "modelo": "Eclipse Cross HPE-S",
+   "anos": "2021 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-eclipse-cross-hpe-s-2022.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-eclipse-cross-hpe-s-2022.png"
   },
   {
    "id": "mitsubishi-galant-vr4-1998",
@@ -3630,6 +3781,16 @@
    "imagem_lado": "imagens/lado/mitsubishi-l200-triton-savana-2026-v2.png"
   },
   {
+   "id": "mitsubishi-l200-triton-sport-gls-2017",
+   "marca": "Mitsubishi",
+   "modelo": "L200 Triton Sport GLS",
+   "anos": "2017 a 2019",
+   "carroceria": "Picape",
+   "imagem": "imagens/mitsubishi-l200-triton-sport-gls-2017.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-l200-triton-sport-gls-2017.png"
+  },
+  {
    "id": "mitsubishi-l200-triton-sport-hpe-s-2021",
    "marca": "Mitsubishi",
    "modelo": "L200 Triton Sport HPE-S",
@@ -3665,9 +3826,9 @@
    "modelo": "Lancer Evolution IX",
    "anos": "2005 a 2007",
    "carroceria": "Sedã",
-   "imagem": "imagens/mitsubishi-lancer-evo-ix-2005.png",
+   "imagem": "imagens/mitsubishi-lancer-evo-ix-2005-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/mitsubishi-lancer-evo-ix-2005.png"
+   "imagem_lado": "imagens/lado/mitsubishi-lancer-evo-ix-2005-v2.png"
   },
   {
    "id": "mitsubishi-lancer-evo-vi-1999",
@@ -3735,9 +3896,9 @@
    "modelo": "Outlander",
    "anos": "2007 a 2013",
    "carroceria": "SUV",
-   "imagem": "imagens/mitsubishi-outlander-2009.png",
+   "imagem": "imagens/mitsubishi-outlander-2009-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/mitsubishi-outlander-2009.png"
+   "imagem_lado": "imagens/lado/mitsubishi-outlander-2009-v2.png"
   },
   {
    "id": "mitsubishi-outlander-2014",
@@ -3835,9 +3996,9 @@
    "modelo": "180SX",
    "anos": "1989 a 1998",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-180sx-1995.png",
+   "imagem": "imagens/nissan-180sx-1995-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-180sx-1995.png"
+   "imagem_lado": "imagens/lado/nissan-180sx-1995-v2.png"
   },
   {
    "id": "nissan-350z-2003",
@@ -3888,6 +4049,16 @@
    "imagem": "imagens/nissan-frontier-2025.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/nissan-frontier-2025.png"
+  },
+  {
+   "id": "nissan-frontier-attack-2024",
+   "marca": "Nissan",
+   "modelo": "Frontier Attack",
+   "anos": "2023 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/nissan-frontier-attack-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-frontier-attack-2024.png"
   },
   {
    "id": "nissan-gtr-2009",
@@ -3965,9 +4136,9 @@
    "modelo": "Sentra",
    "anos": "2014 a 2019",
    "carroceria": "Sedã",
-   "imagem": "imagens/nissan-sentra-2014.png",
+   "imagem": "imagens/nissan-sentra-2014-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-sentra-2014.png"
+   "imagem_lado": "imagens/lado/nissan-sentra-2014-v2.png"
   },
   {
    "id": "nissan-sentra-2023",
@@ -4075,9 +4246,9 @@
    "modelo": "Z",
    "anos": "2023 a 2025",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-z-2023.png",
+   "imagem": "imagens/nissan-z-2023-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-z-2023.png"
+   "imagem_lado": "imagens/lado/nissan-z-2023-v2.png"
   },
   {
    "id": "peugeot-2008-2015",
@@ -4150,6 +4321,16 @@
    "imagem_lado": "imagens/lado/peugeot-208-2020.png"
   },
   {
+   "id": "peugeot-208-gt-2024",
+   "marca": "Peugeot",
+   "modelo": "208 GT",
+   "anos": "2023 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/peugeot-208-gt-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/peugeot-208-gt-2024.png"
+  },
+  {
    "id": "peugeot-3008-2018",
    "marca": "Peugeot",
    "modelo": "3008",
@@ -4205,9 +4386,9 @@
    "modelo": "408",
    "anos": "2010 a 2019",
    "carroceria": "Sedã",
-   "imagem": "imagens/peugeot-408-2011.png",
+   "imagem": "imagens/peugeot-408-2011-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/peugeot-408-2011.png"
+   "imagem_lado": "imagens/lado/peugeot-408-2011-v2.png"
   },
   {
    "id": "peugeot-5008-2019",
@@ -4380,6 +4561,16 @@
    "imagem_lado": "imagens/lado/renault-duster-2016.png"
   },
   {
+   "id": "renault-duster-iconic-2024",
+   "marca": "Renault",
+   "modelo": "Duster Iconic",
+   "anos": "2021 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/renault-duster-iconic-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/renault-duster-iconic-2024.png"
+  },
+  {
    "id": "renault-fluence-2014",
    "marca": "Renault",
    "modelo": "Fluence",
@@ -4395,9 +4586,9 @@
    "modelo": "Kangoo",
    "anos": "2008 a 2018",
    "carroceria": "Furgão",
-   "imagem": "imagens/renault-kangoo-2012.png",
+   "imagem": "imagens/renault-kangoo-2012-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/renault-kangoo-2012.png"
+   "imagem_lado": "imagens/lado/renault-kangoo-2012-v2.png"
   },
   {
    "id": "renault-kardian-2025",
@@ -4465,9 +4656,9 @@
    "modelo": "Master",
    "anos": "2013 a 2025",
    "carroceria": "Van",
-   "imagem": "imagens/renault-master-2015.png",
+   "imagem": "imagens/renault-master-2015-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/renault-master-2015.png"
+   "imagem_lado": "imagens/lado/renault-master-2015-v2.png"
   },
   {
    "id": "renault-megane-2008",
@@ -4655,9 +4846,9 @@
    "modelo": "WRX",
    "anos": "2022 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/subaru-wrx-2022.png",
+   "imagem": "imagens/subaru-wrx-2022-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/subaru-wrx-2022.png"
+   "imagem_lado": "imagens/lado/subaru-wrx-2022-v2.png"
   },
   {
    "id": "subaru-wrx-sti-2015",
@@ -4665,9 +4856,9 @@
    "modelo": "WRX STI",
    "anos": "2015 a 2021",
    "carroceria": "Sedã",
-   "imagem": "imagens/subaru-wrx-sti-2015.png",
+   "imagem": "imagens/subaru-wrx-sti-2015-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/subaru-wrx-sti-2015.png"
+   "imagem_lado": "imagens/lado/subaru-wrx-sti-2015-v2.png"
   },
   {
    "id": "suzuki-grand-vitara-2008",
@@ -4785,9 +4976,9 @@
    "modelo": "Corolla",
    "anos": "1995 a 2002",
    "carroceria": "Sedã",
-   "imagem": "imagens/toyota-corolla-1996.png",
+   "imagem": "imagens/toyota-corolla-1996-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/toyota-corolla-1996.png"
+   "imagem_lado": "imagens/lado/toyota-corolla-1996-v2.png"
   },
   {
    "id": "toyota-corolla-2003",
@@ -4850,6 +5041,16 @@
    "imagem_lado": "imagens/lado/toyota-corolla-cross-2025.png"
   },
   {
+   "id": "toyota-corolla-gr-sport-2023",
+   "marca": "Toyota",
+   "modelo": "Corolla GR-S",
+   "anos": "2021 a 2025",
+   "carroceria": "Sedã",
+   "imagem": "imagens/toyota-corolla-gr-sport-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-corolla-gr-sport-2023.png"
+  },
+  {
    "id": "toyota-etios-2013",
    "marca": "Toyota",
    "modelo": "Etios",
@@ -4865,9 +5066,9 @@
    "modelo": "Etios Cross",
    "anos": "2013 a 2018",
    "carroceria": "Hatch",
-   "imagem": "imagens/toyota-etios-cross-2014.png",
+   "imagem": "imagens/toyota-etios-cross-2014-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/toyota-etios-cross-2014.png"
+   "imagem_lado": "imagens/lado/toyota-etios-cross-2014-v2.png"
   },
   {
    "id": "toyota-etios-sedan-2013",
@@ -4905,9 +5106,9 @@
    "modelo": "GR Corolla",
    "anos": "2023 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/toyota-gr-corolla-2023.png",
+   "imagem": "imagens/toyota-gr-corolla-2023-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/toyota-gr-corolla-2023.png"
+   "imagem_lado": "imagens/lado/toyota-gr-corolla-2023-v2.png"
   },
   {
    "id": "toyota-gr-yaris-2021",
@@ -4925,9 +5126,9 @@
    "modelo": "GT86",
    "anos": "2013 a 2020",
    "carroceria": "Cupê",
-   "imagem": "imagens/toyota-gt86-2013.png",
+   "imagem": "imagens/toyota-gt86-2013-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/toyota-gt86-2013.png"
+   "imagem_lado": "imagens/lado/toyota-gt86-2013-v2.png"
   },
   {
    "id": "toyota-hilux-1995",
@@ -4968,6 +5169,16 @@
    "imagem": "imagens/toyota-hilux-2025.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/toyota-hilux-2025.png"
+  },
+  {
+   "id": "toyota-hilux-gr-sport-2023",
+   "marca": "Toyota",
+   "modelo": "Hilux GR Sport",
+   "anos": "2022 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/toyota-hilux-gr-sport-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-hilux-gr-sport-2023.png"
   },
   {
    "id": "toyota-land-cruiser-300-2022",
@@ -5170,14 +5381,24 @@
    "imagem_lado": "imagens/lado/volkswagen-amarok-2024.png"
   },
   {
+   "id": "volkswagen-amarok-highline-2015",
+   "marca": "Volkswagen",
+   "modelo": "Amarok Highline",
+   "anos": "2013 a 2016",
+   "carroceria": "Picape",
+   "imagem": "imagens/volkswagen-amarok-highline-2015.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-amarok-highline-2015.png"
+  },
+  {
    "id": "volkswagen-arteon-2020",
    "marca": "Volkswagen",
    "modelo": "Arteon",
    "anos": "2017 a 2025",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-arteon-2020.png",
+   "imagem": "imagens/volkswagen-arteon-2020-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-arteon-2020.png"
+   "imagem_lado": "imagens/lado/volkswagen-arteon-2020-v2.png"
   },
   {
    "id": "volkswagen-bora-2000",
@@ -5465,8 +5686,9 @@
    "modelo": "Logus",
    "anos": "1993 a 1997",
    "carroceria": "Sedã",
-   "imagem": "imagens/volkswagen-logus-1994.png",
-   "troca_cor": true
+   "imagem": "imagens/volkswagen-logus-1994-v2.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-logus-1994-v2.png"
   },
   {
    "id": "volkswagen-new-beetle-2008",
@@ -5474,9 +5696,9 @@
    "modelo": "New Beetle",
    "anos": "1998 a 2010",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-new-beetle-2008.png",
+   "imagem": "imagens/volkswagen-new-beetle-2008-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-new-beetle-2008.png"
+   "imagem_lado": "imagens/lado/volkswagen-new-beetle-2008-v2.png"
   },
   {
    "id": "volkswagen-nivus-2021",
@@ -5544,9 +5766,9 @@
    "modelo": "Passat TS",
    "anos": "1976 a 1988",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-passat-ts-1980.png",
+   "imagem": "imagens/volkswagen-passat-ts-1980-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-passat-ts-1980.png"
+   "imagem_lado": "imagens/lado/volkswagen-passat-ts-1980-v2.png"
   },
   {
    "id": "volkswagen-pointer-1995",
@@ -5669,6 +5891,16 @@
    "imagem_lado": "imagens/lado/volkswagen-saveiro-cross-2015.png"
   },
   {
+   "id": "volkswagen-saveiro-cross-2024",
+   "marca": "Volkswagen",
+   "modelo": "Saveiro Cross",
+   "anos": "2023 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/volkswagen-saveiro-cross-2024.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-saveiro-cross-2024.png"
+  },
+  {
    "id": "volkswagen-scirocco-2012",
    "marca": "Volkswagen",
    "modelo": "Scirocco",
@@ -5684,8 +5916,9 @@
    "modelo": "SP2",
    "anos": "1972 a 1976",
    "carroceria": "Cupê",
-   "imagem": "imagens/volkswagen-sp2-1973.png",
-   "troca_cor": true
+   "imagem": "imagens/volkswagen-sp2-1973-v2.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-sp2-1973-v2.png"
   },
   {
    "id": "volkswagen-spacefox-2012",
@@ -5783,9 +6016,9 @@
    "modelo": "Variant",
    "anos": "1969 a 1977",
    "carroceria": "Perua",
-   "imagem": "imagens/volkswagen-variant-1975.png",
+   "imagem": "imagens/volkswagen-variant-1975-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-variant-1975.png"
+   "imagem_lado": "imagens/lado/volkswagen-variant-1975-v2.png"
   },
   {
    "id": "volkswagen-virtus-2018",
