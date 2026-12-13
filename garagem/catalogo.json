@@ -1,5 +1,5 @@
 {
- "versao": 27,
+ "versao": 28,
  "carros": [
   {
    "id": "audi-a1-2012",
@@ -1279,7 +1279,7 @@
    "carroceria": "Sedã",
    "imagem": "imagens/citroen-c4-lounge-2014-v3.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/citroen-c4-lounge-2014-v3.png"
+   "imagem_lado": "imagens/lado/citroen-c4-lounge-2014-v4.png"
   },
   {
    "id": "citroen-c4-picasso-2010",
@@ -4537,7 +4537,7 @@
    "modelo": "208 GT",
    "anos": "2023 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/peugeot-208-gt-2024-v2.png",
+   "imagem": "imagens/peugeot-208-gt-2024-v3.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/peugeot-208-gt-2024-v3.png"
   },
@@ -5657,9 +5657,9 @@
    "modelo": "Brasília",
    "anos": "1973 a 1982",
    "carroceria": "Hatch",
-   "imagem": "imagens/volkswagen-brasilia-1977.png",
+   "imagem": "imagens/volkswagen-brasilia-1977-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-brasilia-1977.png"
+   "imagem_lado": "imagens/lado/volkswagen-brasilia-1977-v2.png"
   },
   {
    "id": "volkswagen-crossfox-2010",
@@ -6920,6 +6920,286 @@
    "imagem": "imagens/mercedes-benz-c180-2003.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/mercedes-benz-c180-2003.png"
+  },
+  {
+   "id": "fiat-fiorino-1995",
+   "marca": "Fiat",
+   "modelo": "Fiorino Furgão",
+   "anos": "1988 a 2013",
+   "carroceria": "Furgão",
+   "imagem": "imagens/fiat-fiorino-1995.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-fiorino-1995.png"
+  },
+  {
+   "id": "renault-19-1995",
+   "marca": "Renault",
+   "modelo": "19 Sedan",
+   "anos": "1993 a 1996",
+   "carroceria": "Sedã",
+   "imagem": "imagens/renault-19-1995.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/renault-19-1995.png"
+  },
+  {
+   "id": "nissan-frontier-2003",
+   "marca": "Nissan",
+   "modelo": "Frontier (1ª geração)",
+   "anos": "2002 a 2007",
+   "carroceria": "Picape",
+   "imagem": "imagens/nissan-frontier-2003.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-frontier-2003.png"
+  },
+  {
+   "id": "mitsubishi-starion-1986",
+   "marca": "Mitsubishi",
+   "modelo": "Starion",
+   "anos": "1982 a 1989",
+   "carroceria": "Cupê",
+   "imagem": "imagens/mitsubishi-starion-1986.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-starion-1986.png"
+  },
+  {
+   "id": "mitsubishi-xpander-2023",
+   "marca": "Mitsubishi",
+   "modelo": "Xpander",
+   "anos": "2017 a 2025",
+   "carroceria": "Minivan",
+   "imagem": "imagens/mitsubishi-xpander-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-xpander-2023.png"
+  },
+  {
+   "id": "mitsubishi-pajero-1991",
+   "marca": "Mitsubishi",
+   "modelo": "Pajero (1ª geração)",
+   "anos": "1982 a 1991",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-pajero-1991.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-pajero-1991.png"
+  },
+  {
+   "id": "mitsubishi-l200-1990",
+   "marca": "Mitsubishi",
+   "modelo": "L200 (1ª geração)",
+   "anos": "1986 a 1996",
+   "carroceria": "Picape",
+   "imagem": "imagens/mitsubishi-l200-1990.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-l200-1990.png"
+  },
+  {
+   "id": "honda-civic-type-r-ek9-1997",
+   "marca": "Honda",
+   "modelo": "Civic Type R EK9",
+   "anos": "1997 a 2000",
+   "carroceria": "Hatch",
+   "imagem": "imagens/honda-civic-type-r-ek9-1997.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-civic-type-r-ek9-1997.png"
+  },
+  {
+   "id": "toyota-hilux-1985",
+   "marca": "Toyota",
+   "modelo": "Hilux (4ª geração)",
+   "anos": "1983 a 1988",
+   "carroceria": "Picape",
+   "imagem": "imagens/toyota-hilux-1985.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-hilux-1985.png"
+  },
+  {
+   "id": "toyota-celica-gt4-1990",
+   "marca": "Toyota",
+   "modelo": "Celica GT-Four ST185",
+   "anos": "1989 a 1993",
+   "carroceria": "Cupê",
+   "imagem": "imagens/toyota-celica-gt4-1990.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-celica-gt4-1990.png"
+  },
+  {
+   "id": "nissan-patrol-2000",
+   "marca": "Nissan",
+   "modelo": "Patrol Y61",
+   "anos": "1997 a 2010",
+   "carroceria": "SUV",
+   "imagem": "imagens/nissan-patrol-2000.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-patrol-2000.png"
+  },
+  {
+   "id": "mazda-rx-7-fc-1988",
+   "marca": "Mazda",
+   "modelo": "RX-7 FC",
+   "anos": "1985 a 1992",
+   "carroceria": "Cupê",
+   "imagem": "imagens/mazda-rx-7-fc-1988.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mazda-rx-7-fc-1988.png"
+  },
+  {
+   "id": "chevrolet-chevy-500-1985",
+   "marca": "Chevrolet",
+   "modelo": "Chevy 500",
+   "anos": "1983 a 1995",
+   "carroceria": "Picape",
+   "imagem": "imagens/chevrolet-chevy-500-1985.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-chevy-500-1985.png"
+  },
+  {
+   "id": "chevrolet-calibra-1994",
+   "marca": "Chevrolet",
+   "modelo": "Calibra",
+   "anos": "1994 a 1996",
+   "carroceria": "Cupê",
+   "imagem": "imagens/chevrolet-calibra-1994.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-calibra-1994.png"
+  },
+  {
+   "id": "chevrolet-tigra-1998",
+   "marca": "Chevrolet",
+   "modelo": "Tigra",
+   "anos": "1998 a 1999",
+   "carroceria": "Cupê",
+   "imagem": "imagens/chevrolet-tigra-1998.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-tigra-1998.png"
+  },
+  {
+   "id": "volkswagen-karmann-ghia-1970",
+   "marca": "Volkswagen",
+   "modelo": "Karmann-Ghia",
+   "anos": "1962 a 1975",
+   "carroceria": "Cupê",
+   "imagem": "imagens/volkswagen-karmann-ghia-1970.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-karmann-ghia-1970.png"
+  },
+  {
+   "id": "dodge-dart-1975",
+   "marca": "Dodge",
+   "modelo": "Dart",
+   "anos": "1969 a 1981",
+   "carroceria": "Sedã",
+   "imagem": "imagens/dodge-dart-1975.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/dodge-dart-1975.png"
+  },
+  {
+   "id": "jeep-willys-1960",
+   "marca": "Jeep",
+   "modelo": "Willys CJ-5",
+   "anos": "1957 a 1983",
+   "carroceria": "SUV",
+   "imagem": "imagens/jeep-willys-1960.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/jeep-willys-1960.png"
+  },
+  {
+   "id": "chevrolet-bel-air-1957",
+   "marca": "Chevrolet",
+   "modelo": "Bel Air",
+   "anos": "1955 a 1957",
+   "carroceria": "Sedã",
+   "imagem": "imagens/chevrolet-bel-air-1957.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-bel-air-1957.png"
+  },
+  {
+   "id": "hyundai-santa-cruz-2022",
+   "marca": "Hyundai",
+   "modelo": "Santa Cruz",
+   "anos": "2022 a 2025",
+   "carroceria": "Picape",
+   "imagem": "imagens/hyundai-santa-cruz-2022.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hyundai-santa-cruz-2022.png"
+  },
+  {
+   "id": "peugeot-504-1980",
+   "marca": "Peugeot",
+   "modelo": "504",
+   "anos": "1968 a 1983",
+   "carroceria": "Sedã",
+   "imagem": "imagens/peugeot-504-1980.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/peugeot-504-1980.png"
+  },
+  {
+   "id": "citroen-ds-1970",
+   "marca": "Citroën",
+   "modelo": "DS",
+   "anos": "1955 a 1975",
+   "carroceria": "Sedã",
+   "imagem": "imagens/citroen-ds-1970.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/citroen-ds-1970.png"
+  },
+  {
+   "id": "bmw-x5-e53-2004",
+   "marca": "BMW",
+   "modelo": "X5 E53",
+   "anos": "2000 a 2006",
+   "carroceria": "SUV",
+   "imagem": "imagens/bmw-x5-e53-2004.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/bmw-x5-e53-2004.png"
+  },
+  {
+   "id": "porsche-911-turbo-930-1985",
+   "marca": "Porsche",
+   "modelo": "911 Turbo (930)",
+   "anos": "1975 a 1989",
+   "carroceria": "Cupê",
+   "imagem": "imagens/porsche-911-turbo-930-1985.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/porsche-911-turbo-930-1985.png"
+  },
+  {
+   "id": "lamborghini-countach-1985",
+   "marca": "Lamborghini",
+   "modelo": "Countach",
+   "anos": "1974 a 1990",
+   "carroceria": "Cupê",
+   "imagem": "imagens/lamborghini-countach-1985.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/lamborghini-countach-1985.png"
+  },
+  {
+   "id": "ferrari-testarossa-1987",
+   "marca": "Ferrari",
+   "modelo": "Testarossa",
+   "anos": "1984 a 1991",
+   "carroceria": "Cupê",
+   "imagem": "imagens/ferrari-testarossa-1987.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ferrari-testarossa-1987.png"
+  },
+  {
+   "id": "tesla-model-y-2023",
+   "marca": "Tesla",
+   "modelo": "Model Y",
+   "anos": "2020 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/tesla-model-y-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/tesla-model-y-2023.png"
+  },
+  {
+   "id": "jeep-cherokee-2015",
+   "marca": "Jeep",
+   "modelo": "Cherokee",
+   "anos": "2014 a 2018",
+   "carroceria": "SUV",
+   "imagem": "imagens/jeep-cherokee-2015.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/jeep-cherokee-2015.png"
   }
  ]
 }
