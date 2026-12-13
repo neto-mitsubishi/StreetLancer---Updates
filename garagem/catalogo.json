@@ -1,5 +1,5 @@
 {
- "versao": 26,
+ "versao": 27,
  "carros": [
   {
    "id": "audi-a1-2012",
@@ -307,9 +307,9 @@
    "modelo": "Dolphin Mini",
    "anos": "2024 a 2025",
    "carroceria": "Hatch",
-   "imagem": "imagens/byd-dolphin-mini-2024.png",
+   "imagem": "imagens/byd-dolphin-mini-2024-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/byd-dolphin-mini-2024.png"
+   "imagem_lado": "imagens/lado/byd-dolphin-mini-2024-v2.png"
   },
   {
    "id": "byd-king-2025",
@@ -437,9 +437,9 @@
    "modelo": "Tiggo 8",
    "anos": "2022 a 2025",
    "carroceria": "SUV",
-   "imagem": "imagens/caoa-chery-tiggo-8-2022-v3.png",
+   "imagem": "imagens/caoa-chery-tiggo-8-2022-v4.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/caoa-chery-tiggo-8-2022-v3.png"
+   "imagem_lado": "imagens/lado/caoa-chery-tiggo-8-2022-v4.png"
   },
   {
    "id": "chevrolet-agile-2011",
@@ -597,9 +597,9 @@
    "modelo": "Chevette",
    "anos": "1983 a 1993",
    "carroceria": "Sedã",
-   "imagem": "imagens/chevrolet-chevette-1985.png",
+   "imagem": "imagens/chevrolet-chevette-1985-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/chevrolet-chevette-1985.png"
+   "imagem_lado": "imagens/lado/chevrolet-chevette-1985-v2.png"
   },
   {
    "id": "chevrolet-chevette-hatch-1985",
@@ -1687,9 +1687,9 @@
    "modelo": "Siena",
    "anos": "2008 a 2012",
    "carroceria": "Sedã",
-   "imagem": "imagens/fiat-siena-2008-v3.png",
+   "imagem": "imagens/fiat-siena-2008-v4.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/fiat-siena-2008-v3.png"
+   "imagem_lado": "imagens/lado/fiat-siena-2008-v4.png"
   },
   {
    "id": "fiat-stilo-2008",
@@ -2107,9 +2107,9 @@
    "modelo": "Fiesta Sedan",
    "anos": "2004 a 2014",
    "carroceria": "Sedã",
-   "imagem": "imagens/ford-fiesta-sedan-2005-v3.png",
+   "imagem": "imagens/ford-fiesta-sedan-2005-v4.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/ford-fiesta-sedan-2005-v3.png"
+   "imagem_lado": "imagens/lado/ford-fiesta-sedan-2005-v4.png"
   },
   {
    "id": "ford-fiesta-st-2014",
@@ -4147,9 +4147,9 @@
    "modelo": "180SX",
    "anos": "1989 a 1998",
    "carroceria": "Cupê",
-   "imagem": "imagens/nissan-180sx-1995-v2.png",
+   "imagem": "imagens/nissan-180sx-1995-v3.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/nissan-180sx-1995-v3.png"
+   "imagem_lado": "imagens/lado/nissan-180sx-1995-v4.png"
   },
   {
    "id": "nissan-350z-2003",
@@ -4539,7 +4539,7 @@
    "carroceria": "Hatch",
    "imagem": "imagens/peugeot-208-gt-2024-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/peugeot-208-gt-2024-v2.png"
+   "imagem_lado": "imagens/lado/peugeot-208-gt-2024-v3.png"
   },
   {
    "id": "peugeot-3008-2018",
@@ -4787,9 +4787,9 @@
    "modelo": "Fluence",
    "anos": "2011 a 2018",
    "carroceria": "Sedã",
-   "imagem": "imagens/renault-fluence-2014-v3.png",
+   "imagem": "imagens/renault-fluence-2014-v4.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/renault-fluence-2014-v3.png"
+   "imagem_lado": "imagens/lado/renault-fluence-2014-v4.png"
   },
   {
    "id": "renault-kangoo-2012",
@@ -5497,9 +5497,9 @@
    "modelo": "Supra MK3",
    "anos": "1986 a 1993",
    "carroceria": "Cupê",
-   "imagem": "imagens/toyota-supra-mk3-1990.png",
+   "imagem": "imagens/toyota-supra-mk3-1990-v2.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/toyota-supra-mk3-1990.png"
+   "imagem_lado": "imagens/lado/toyota-supra-mk3-1990-v2.png"
   },
   {
    "id": "toyota-supra-mk4-tuned",
@@ -6267,9 +6267,9 @@
    "modelo": "SP2",
    "anos": "1972 a 1976",
    "carroceria": "Cupê",
-   "imagem": "imagens/volkswagen-sp2-1973-v4.png",
+   "imagem": "imagens/volkswagen-sp2-1973-v5.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/volkswagen-sp2-1973-v4.png"
+   "imagem_lado": "imagens/lado/volkswagen-sp2-1973-v5.png"
   },
   {
    "id": "volkswagen-spacefox-2012",
@@ -6592,16 +6592,6 @@
    "imagem_lado": "imagens/lado/nissan-240z-1971.png"
   },
   {
-   "id": "honda-cr-v-2019",
-   "marca": "Honda",
-   "modelo": "CR-V",
-   "anos": "2017 a 2022",
-   "carroceria": "SUV",
-   "imagem": "imagens/honda-cr-v-2019.png",
-   "troca_cor": true,
-   "imagem_lado": "imagens/lado/honda-cr-v-2019.png"
-  },
-  {
    "id": "gwm-tank-300-2024",
    "marca": "GWM",
    "modelo": "Tank 300",
@@ -6740,6 +6730,196 @@
    "imagem": "imagens/ford-versailles-1993.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/ford-versailles-1993.png"
+  },
+  {
+   "id": "mitsubishi-lancer-evolution-i-1992",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer Evolution I",
+   "anos": "1992 a 1994",
+   "carroceria": "Sedã",
+   "imagem": "imagens/mitsubishi-lancer-evolution-i-1992.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-lancer-evolution-i-1992.png"
+  },
+  {
+   "id": "mitsubishi-lancer-evolution-ii-1994",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer Evolution II",
+   "anos": "1994 a 1995",
+   "carroceria": "Sedã",
+   "imagem": "imagens/mitsubishi-lancer-evolution-ii-1994.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-lancer-evolution-ii-1994.png"
+  },
+  {
+   "id": "mitsubishi-pajero-sport-2005",
+   "marca": "Mitsubishi",
+   "modelo": "Pajero Sport (1ª geração)",
+   "anos": "1998 a 2008",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-pajero-sport-2005.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-pajero-sport-2005.png"
+  },
+  {
+   "id": "mitsubishi-pajero-1995",
+   "marca": "Mitsubishi",
+   "modelo": "Pajero (2ª geração)",
+   "anos": "1991 a 1999",
+   "carroceria": "SUV",
+   "imagem": "imagens/mitsubishi-pajero-1995.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-pajero-1995.png"
+  },
+  {
+   "id": "mitsubishi-lancer-2001",
+   "marca": "Mitsubishi",
+   "modelo": "Lancer (7ª geração)",
+   "anos": "2000 a 2007",
+   "carroceria": "Sedã",
+   "imagem": "imagens/mitsubishi-lancer-2001.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-lancer-2001.png"
+  },
+  {
+   "id": "chevrolet-vectra-1994",
+   "marca": "Chevrolet",
+   "modelo": "Vectra (1ª geração)",
+   "anos": "1993 a 1996",
+   "carroceria": "Sedã",
+   "imagem": "imagens/chevrolet-vectra-1994.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-vectra-1994.png"
+  },
+  {
+   "id": "chevrolet-corsa-sedan-1997",
+   "marca": "Chevrolet",
+   "modelo": "Corsa Sedan",
+   "anos": "1995 a 2002",
+   "carroceria": "Sedã",
+   "imagem": "imagens/chevrolet-corsa-sedan-1997.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-corsa-sedan-1997.png"
+  },
+  {
+   "id": "fiat-siena-1998",
+   "marca": "Fiat",
+   "modelo": "Siena (1ª geração)",
+   "anos": "1997 a 2000",
+   "carroceria": "Sedã",
+   "imagem": "imagens/fiat-siena-1998.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-siena-1998.png"
+  },
+  {
+   "id": "fiat-500e-2023",
+   "marca": "Fiat",
+   "modelo": "500e",
+   "anos": "2021 a 2025",
+   "carroceria": "Hatch",
+   "imagem": "imagens/fiat-500e-2023.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-500e-2023.png"
+  },
+  {
+   "id": "volkswagen-apollo-1991",
+   "marca": "Volkswagen",
+   "modelo": "Apollo",
+   "anos": "1990 a 1992",
+   "carroceria": "Sedã",
+   "imagem": "imagens/volkswagen-apollo-1991.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-apollo-1991.png"
+  },
+  {
+   "id": "volkswagen-saveiro-g1-1985",
+   "marca": "Volkswagen",
+   "modelo": "Saveiro (1ª geração)",
+   "anos": "1982 a 1996",
+   "carroceria": "Picape",
+   "imagem": "imagens/volkswagen-saveiro-g1-1985.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/volkswagen-saveiro-g1-1985.png"
+  },
+  {
+   "id": "ford-royale-1994",
+   "marca": "Ford",
+   "modelo": "Royale",
+   "anos": "1992 a 1996",
+   "carroceria": "Perua",
+   "imagem": "imagens/ford-royale-1994.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-royale-1994.png"
+  },
+  {
+   "id": "honda-civic-1998",
+   "marca": "Honda",
+   "modelo": "Civic (6ª geração)",
+   "anos": "1997 a 2000",
+   "carroceria": "Sedã",
+   "imagem": "imagens/honda-civic-1998.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-civic-1998.png"
+  },
+  {
+   "id": "hyundai-santa-fe-2007",
+   "marca": "Hyundai",
+   "modelo": "Santa Fe",
+   "anos": "2007 a 2012",
+   "carroceria": "SUV",
+   "imagem": "imagens/hyundai-santa-fe-2007.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hyundai-santa-fe-2007.png"
+  },
+  {
+   "id": "hyundai-veracruz-2010",
+   "marca": "Hyundai",
+   "modelo": "Veracruz",
+   "anos": "2007 a 2012",
+   "carroceria": "SUV",
+   "imagem": "imagens/hyundai-veracruz-2010.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hyundai-veracruz-2010.png"
+  },
+  {
+   "id": "peugeot-106-1997",
+   "marca": "Peugeot",
+   "modelo": "106",
+   "anos": "1993 a 2003",
+   "carroceria": "Hatch",
+   "imagem": "imagens/peugeot-106-1997.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/peugeot-106-1997.png"
+  },
+  {
+   "id": "kia-sorento-2011",
+   "marca": "Kia",
+   "modelo": "Sorento",
+   "anos": "2010 a 2014",
+   "carroceria": "SUV",
+   "imagem": "imagens/kia-sorento-2011.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/kia-sorento-2011.png"
+  },
+  {
+   "id": "bmw-540i-e39-1998",
+   "marca": "BMW",
+   "modelo": "540i E39",
+   "anos": "1996 a 2003",
+   "carroceria": "Sedã",
+   "imagem": "imagens/bmw-540i-e39-1998.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/bmw-540i-e39-1998.png"
+  },
+  {
+   "id": "mercedes-benz-c180-2003",
+   "marca": "Mercedes-Benz",
+   "modelo": "C180 (W203)",
+   "anos": "2001 a 2007",
+   "carroceria": "Sedã",
+   "imagem": "imagens/mercedes-benz-c180-2003.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mercedes-benz-c180-2003.png"
   }
  ]
 }
