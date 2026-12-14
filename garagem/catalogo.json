@@ -1,5 +1,5 @@
 {
- "versao": 28,
+ "versao": 29,
  "carros": [
   {
    "id": "audi-a1-2012",
@@ -5587,9 +5587,9 @@
    "modelo": "T4",
    "anos": "2015 a 2021",
    "carroceria": "SUV",
-   "imagem": "imagens/troller-t4-2015-v2.png",
+   "imagem": "imagens/troller-t4-2015-v3.png",
    "troca_cor": true,
-   "imagem_lado": "imagens/lado/troller-t4-2015.png"
+   "imagem_lado": "imagens/lado/troller-t4-2015-v2.png"
   },
   {
    "id": "volkswagen-amarok-2010",
@@ -7200,6 +7200,366 @@
    "imagem": "imagens/jeep-cherokee-2015.png",
    "troca_cor": true,
    "imagem_lado": "imagens/lado/jeep-cherokee-2015.png"
+  },
+  {
+   "id": "willys-aero-1962",
+   "marca": "Willys",
+   "modelo": "Aero-Willys",
+   "anos": "1960 a 1971",
+   "carroceria": "Sedã",
+   "imagem": "imagens/willys-aero-1962.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/willys-aero-1962.png"
+  },
+  {
+   "id": "willys-rural-1960",
+   "marca": "Willys",
+   "modelo": "Rural",
+   "anos": "1956 a 1977",
+   "carroceria": "Perua",
+   "imagem": "imagens/willys-rural-1960.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/willys-rural-1960.png"
+  },
+  {
+   "id": "dkw-vemaguet-1962",
+   "marca": "DKW-Vemag",
+   "modelo": "Vemaguet",
+   "anos": "1958 a 1967",
+   "carroceria": "Perua",
+   "imagem": "imagens/dkw-vemaguet-1962.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/dkw-vemaguet-1962.png"
+  },
+  {
+   "id": "simca-chambord-1959",
+   "marca": "Simca",
+   "modelo": "Chambord",
+   "anos": "1959 a 1967",
+   "carroceria": "Sedã",
+   "imagem": "imagens/simca-chambord-1959.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/simca-chambord-1959.png"
+  },
+  {
+   "id": "puma-gtb-1974",
+   "marca": "Puma",
+   "modelo": "GTB",
+   "anos": "1974 a 1984",
+   "carroceria": "Cupê",
+   "imagem": "imagens/puma-gtb-1974.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/puma-gtb-1974.png"
+  },
+  {
+   "id": "gurgel-br800-1988",
+   "marca": "Gurgel",
+   "modelo": "BR-800",
+   "anos": "1988 a 1991",
+   "carroceria": "Hatch",
+   "imagem": "imagens/gurgel-br800-1988.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/gurgel-br800-1988.png"
+  },
+  {
+   "id": "fiat-panorama-1980",
+   "marca": "Fiat",
+   "modelo": "Panorama",
+   "anos": "1980 a 1986",
+   "carroceria": "Perua",
+   "imagem": "imagens/fiat-panorama-1980.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/fiat-panorama-1980.png"
+  },
+  {
+   "id": "chevrolet-corvette-c2-1963",
+   "marca": "Chevrolet",
+   "modelo": "Corvette Sting Ray C2",
+   "anos": "1963 a 1967",
+   "carroceria": "Cupê",
+   "imagem": "imagens/chevrolet-corvette-c2-1963.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/chevrolet-corvette-c2-1963.png"
+  },
+  {
+   "id": "pontiac-firebird-1977",
+   "marca": "Pontiac",
+   "modelo": "Firebird Trans Am",
+   "anos": "1977 a 1981",
+   "carroceria": "Cupê",
+   "imagem": "imagens/pontiac-firebird-1977.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/pontiac-firebird-1977.png"
+  },
+  {
+   "id": "plymouth-barracuda-1970",
+   "marca": "Plymouth",
+   "modelo": "Hemi Cuda",
+   "anos": "1970 a 1974",
+   "carroceria": "Cupê",
+   "imagem": "imagens/plymouth-barracuda-1970.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/plymouth-barracuda-1970.png"
+  },
+  {
+   "id": "ford-gt40-1966",
+   "marca": "Ford",
+   "modelo": "GT40",
+   "anos": "1964 a 1969",
+   "carroceria": "Cupê",
+   "imagem": "imagens/ford-gt40-1966.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-gt40-1966.png"
+  },
+  {
+   "id": "shelby-cobra-1965",
+   "marca": "Shelby",
+   "modelo": "Cobra 427",
+   "anos": "1965 a 1967",
+   "carroceria": "Conversível",
+   "imagem": "imagens/shelby-cobra-1965.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/shelby-cobra-1965.png"
+  },
+  {
+   "id": "ferrari-458-2010",
+   "marca": "Ferrari",
+   "modelo": "458 Italia",
+   "anos": "2010 a 2015",
+   "carroceria": "Cupê",
+   "imagem": "imagens/ferrari-458-2010.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ferrari-458-2010.png"
+  },
+  {
+   "id": "ferrari-f50-1995",
+   "marca": "Ferrari",
+   "modelo": "F50",
+   "anos": "1995 a 1997",
+   "carroceria": "Conversível",
+   "imagem": "imagens/ferrari-f50-1995.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ferrari-f50-1995.png"
+  },
+  {
+   "id": "lamborghini-diablo-1990",
+   "marca": "Lamborghini",
+   "modelo": "Diablo",
+   "anos": "1990 a 2001",
+   "carroceria": "Cupê",
+   "imagem": "imagens/lamborghini-diablo-1990.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/lamborghini-diablo-1990.png"
+  },
+  {
+   "id": "lamborghini-miura-1966",
+   "marca": "Lamborghini",
+   "modelo": "Miura",
+   "anos": "1966 a 1973",
+   "carroceria": "Cupê",
+   "imagem": "imagens/lamborghini-miura-1966.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/lamborghini-miura-1966.png"
+  },
+  {
+   "id": "porsche-356-1955",
+   "marca": "Porsche",
+   "modelo": "356 Speedster",
+   "anos": "1954 a 1958",
+   "carroceria": "Conversível",
+   "imagem": "imagens/porsche-356-1955.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/porsche-356-1955.png"
+  },
+  {
+   "id": "porsche-carrera-gt-2004",
+   "marca": "Porsche",
+   "modelo": "Carrera GT",
+   "anos": "2004 a 2007",
+   "carroceria": "Conversível",
+   "imagem": "imagens/porsche-carrera-gt-2004.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/porsche-carrera-gt-2004.png"
+  },
+  {
+   "id": "mclaren-p1-2013",
+   "marca": "McLaren",
+   "modelo": "P1",
+   "anos": "2013 a 2015",
+   "carroceria": "Cupê",
+   "imagem": "imagens/mclaren-p1-2013.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mclaren-p1-2013.png"
+  },
+  {
+   "id": "bugatti-veyron-2005",
+   "marca": "Bugatti",
+   "modelo": "Veyron",
+   "anos": "2005 a 2015",
+   "carroceria": "Cupê",
+   "imagem": "imagens/bugatti-veyron-2005.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/bugatti-veyron-2005.png"
+  },
+  {
+   "id": "mercedes-300sl-1954",
+   "marca": "Mercedes-Benz",
+   "modelo": "300 SL Gullwing",
+   "anos": "1954 a 1957",
+   "carroceria": "Cupê",
+   "imagem": "imagens/mercedes-300sl-1954.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mercedes-300sl-1954.png"
+  },
+  {
+   "id": "bmw-2002-1973",
+   "marca": "BMW",
+   "modelo": "2002 Turbo",
+   "anos": "1973 a 1975",
+   "carroceria": "Sedã",
+   "imagem": "imagens/bmw-2002-1973.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/bmw-2002-1973.png"
+  },
+  {
+   "id": "lancia-delta-integrale-1988",
+   "marca": "Lancia",
+   "modelo": "Delta HF Integrale",
+   "anos": "1988 a 1994",
+   "carroceria": "Hatch",
+   "imagem": "imagens/lancia-delta-integrale-1988.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/lancia-delta-integrale-1988.png"
+  },
+  {
+   "id": "peugeot-205-gti-1984",
+   "marca": "Peugeot",
+   "modelo": "205 GTI",
+   "anos": "1984 a 1994",
+   "carroceria": "Hatch",
+   "imagem": "imagens/peugeot-205-gti-1984.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/peugeot-205-gti-1984.png"
+  },
+  {
+   "id": "audi-quattro-1980",
+   "marca": "Audi",
+   "modelo": "Quattro",
+   "anos": "1980 a 1991",
+   "carroceria": "Cupê",
+   "imagem": "imagens/audi-quattro-1980.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/audi-quattro-1980.png"
+  },
+  {
+   "id": "nissan-skyline-hakosuka-1969",
+   "marca": "Nissan",
+   "modelo": "Skyline GT-R Hakosuka",
+   "anos": "1969 a 1972",
+   "carroceria": "Cupê",
+   "imagem": "imagens/nissan-skyline-hakosuka-1969.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-skyline-hakosuka-1969.png"
+  },
+  {
+   "id": "nissan-300zx-1990",
+   "marca": "Nissan",
+   "modelo": "300ZX",
+   "anos": "1990 a 2000",
+   "carroceria": "Cupê",
+   "imagem": "imagens/nissan-300zx-1990.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/nissan-300zx-1990.png"
+  },
+  {
+   "id": "mitsubishi-eclipse-2000",
+   "marca": "Mitsubishi",
+   "modelo": "Eclipse GT (3ª geração)",
+   "anos": "2000 a 2005",
+   "carroceria": "Cupê",
+   "imagem": "imagens/mitsubishi-eclipse-2000.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mitsubishi-eclipse-2000.png"
+  },
+  {
+   "id": "mazda-mx5-nb-1998",
+   "marca": "Mazda",
+   "modelo": "MX-5 NB",
+   "anos": "1998 a 2005",
+   "carroceria": "Conversível",
+   "imagem": "imagens/mazda-mx5-nb-1998.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/mazda-mx5-nb-1998.png"
+  },
+  {
+   "id": "honda-integra-dc5-2002",
+   "marca": "Honda",
+   "modelo": "Integra Type R DC5",
+   "anos": "2001 a 2006",
+   "carroceria": "Cupê",
+   "imagem": "imagens/honda-integra-dc5-2002.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/honda-integra-dc5-2002.png"
+  },
+  {
+   "id": "toyota-fj40-1975",
+   "marca": "Toyota",
+   "modelo": "Land Cruiser FJ40",
+   "anos": "1960 a 1984",
+   "carroceria": "SUV",
+   "imagem": "imagens/toyota-fj40-1975.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/toyota-fj40-1975.png"
+  },
+  {
+   "id": "cadillac-escalade-2021",
+   "marca": "Cadillac",
+   "modelo": "Escalade",
+   "anos": "2021 a 2025",
+   "carroceria": "SUV",
+   "imagem": "imagens/cadillac-escalade-2021.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/cadillac-escalade-2021.png"
+  },
+  {
+   "id": "hummer-h1-1992",
+   "marca": "Hummer",
+   "modelo": "H1",
+   "anos": "1992 a 2006",
+   "carroceria": "SUV",
+   "imagem": "imagens/hummer-h1-1992.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/hummer-h1-1992.png"
+  },
+  {
+   "id": "aston-martin-db5-1963",
+   "marca": "Aston Martin",
+   "modelo": "DB5",
+   "anos": "1963 a 1965",
+   "carroceria": "Cupê",
+   "imagem": "imagens/aston-martin-db5-1963.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/aston-martin-db5-1963.png"
+  },
+  {
+   "id": "ford-escort-cosworth-1992",
+   "marca": "Ford",
+   "modelo": "Escort RS Cosworth",
+   "anos": "1992 a 1996",
+   "carroceria": "Hatch",
+   "imagem": "imagens/ford-escort-cosworth-1992.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/ford-escort-cosworth-1992.png"
+  },
+  {
+   "id": "alfa-giulia-2017",
+   "marca": "Alfa Romeo",
+   "modelo": "Giulia Quadrifoglio",
+   "anos": "2017 a 2025",
+   "carroceria": "Sedã",
+   "imagem": "imagens/alfa-giulia-2017.png",
+   "troca_cor": true,
+   "imagem_lado": "imagens/lado/alfa-giulia-2017.png"
   }
  ]
 }
