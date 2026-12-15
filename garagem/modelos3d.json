@@ -1,0 +1,17 @@
+{
+  "versao": 1,
+  "modelos": {
+    "hyundai-hb20-2013": {
+      "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/hyundai-hb20-2013.glb",
+      "credito": "Modelo 3D: \"Hyundai HB20\" por niev (CC BY 4.0), Sketchfab"
+    },
+    "chevrolet-onix-plus-2020": {
+      "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/chevrolet-onix-plus-2020.glb",
+      "credito": "Modelo 3D: \"chevrolet onix\" por uzbek_supra (CC BY 4.0), Sketchfab"
+    },
+    "mitsubishi-lancer-evo-x-2008": {
+      "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/mitsubishi-lancer-evo-x-2008.glb",
+      "credito": "Modelo 3D: \"2011 Mitsubishi Lancer Sedan ES\" por icouldntdecideahandle3d (CC BY 4.0), Sketchfab"
+    }
+  }
+}
