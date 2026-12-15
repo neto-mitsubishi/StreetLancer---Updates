@@ -1,9 +1,10 @@
 {
-  "versionCode": 82,
-  "versionName": "0.82.0",
+  "versionCode": 84,
+  "versionName": "0.84.0",
   "apk": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/latest/download/StreetLancer.apk",
-  "notas": "Carros em 3D na tela inicial (Garagem), modo noite, viagens, lembretes do carro e melhorias no player"
+  "notas": "Correcoes, games and ranking, realistic background"
 }
+
 
 
 
