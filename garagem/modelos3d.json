@@ -1,45 +1,26 @@
 {
-    "versao":  2,
-    "modelos":  {
-                    "hyundai-hb20-2013":  {
-                                              "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/hyundai-hb20-2013.glb",
-                                              "credito":  "Modelo 3D: \"Hyundai HB20\" por niev (CC BY 4.0), Sketchfab"
-                                          },
-                    "chevrolet-onix-plus-2020":  {
-                                                     "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/chevrolet-onix-plus-2020.glb",
-                                                     "credito":  "Modelo 3D: \"chevrolet onix\" por uzbek_supra (CC BY 4.0), Sketchfab"
-                                                 },
-                    "mitsubishi-lancer-evo-x-2008":  {
-                                                         "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/mitsubishi-lancer-evo-x-2008-v2.glb",
-                                                         "credito":  "Modelo 3D: \"Mitsubishi Lancer Evolution X GSR (CZ4A)\" por Car2022 (CC BY 4.0), Sketchfab"
-                                                     },
-                    "honda-civic-1995":  {
-                                             "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/honda-civic-1995.glb",
-                                             "credito":  "Modelo 3D: \"1991 Honda Civic EG6\" por rifdanzz (CC BY 4.0), Sketchfab"
-                                         },
-                    "subaru-impreza-gc8-1998":  {
-                                                    "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/subaru-impreza-gc8-1998.glb",
-                                                    "credito":  "Modelo 3D: \"Subaru Impreza WRX STi Version VI (GC8)\" por Car2022 (CC BY 4.0), Sketchfab"
-                                                },
-                    "nissan-skyline-r34-1999":  {
-                                                    "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/nissan-skyline-r34-1999.glb",
-                                                    "credito":  "Modelo 3D: \"Nissan Skyline R34 GT-R\" por Lexyc16 (CC BY 4.0), Sketchfab"
-                                                },
-                    "volkswagen-golf-gti-mk8-2023":  {
-                                                         "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/volkswagen-golf-gti-mk8-2023.glb",
-                                                         "credito":  "Modelo 3D: \"Volkswagen Golf 8. GTI (A8)\" por Car2022 (CC BY 4.0), Sketchfab"
-                                                     },
-                    "ford-mustang-shelby-gt500-2020":  {
-                                                           "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/ford-mustang-shelby-gt500-2020.glb",
-                                                           "credito":  "Modelo 3D: \"Ford Mustang Shelby GT500\" por saitoyang (CC BY 4.0), Sketchfab"
-                                                       },
-                    "toyota-corolla-2020":  {
-                                                "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/toyota-corolla-2020.glb",
-                                                "credito":  "Modelo 3D: \"Toyota Corolla 2020\" por ItsDiyor (CC BY 4.0), Sketchfab"
-                                            },
-                    "ford-ka-2015":  {
-                                         "arquivo":  "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/ford-ka-2015.glb",
-                                         "credito":  "Modelo 3D: \"2016 Ford Ka\" por tonielpro520 (CC BY 4.0), Sketchfab"
-                                     }
-                }
+  "versao": 3,
+  "modelos": {
+    "hyundai-hb20-2013": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/hyundai-hb20-2013.glb", "credito": "Modelo 3D: \"Hyundai HB20\" por niev (CC BY 4.0), Sketchfab" },
+    "chevrolet-onix-plus-2020": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/chevrolet-onix-plus-2020.glb", "credito": "Modelo 3D: \"chevrolet onix\" por uzbek_supra (CC BY 4.0), Sketchfab" },
+    "mitsubishi-lancer-evo-x-2008": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/mitsubishi-lancer-evo-x-2008-v2.glb", "credito": "Modelo 3D: \"Mitsubishi Lancer Evolution X GSR (CZ4A)\" por Car2022 (CC BY 4.0), Sketchfab" },
+    "honda-civic-1995": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/honda-civic-1995.glb", "credito": "Modelo 3D: \"1991 Honda Civic EG6\" por rifdanzz (CC BY 4.0), Sketchfab" },
+    "subaru-impreza-gc8-1998": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/subaru-impreza-gc8-1998.glb", "credito": "Modelo 3D: \"Subaru Impreza WRX STi Version VI (GC8)\" por Car2022 (CC BY 4.0), Sketchfab" },
+    "nissan-skyline-r34-1999": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/nissan-skyline-r34-1999.glb", "credito": "Modelo 3D: \"Nissan Skyline R34 GT-R\" por Lexyc16 (CC BY 4.0), Sketchfab" },
+    "volkswagen-golf-gti-mk8-2023": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/volkswagen-golf-gti-mk8-2023.glb", "credito": "Modelo 3D: \"Volkswagen Golf 8. GTI (A8)\" por Car2022 (CC BY 4.0), Sketchfab" },
+    "ford-mustang-shelby-gt500-2020": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/ford-mustang-shelby-gt500-2020.glb", "credito": "Modelo 3D: \"Ford Mustang Shelby GT500\" por saitoyang (CC BY 4.0), Sketchfab" },
+    "toyota-corolla-2020": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/toyota-corolla-2020.glb", "credito": "Modelo 3D: \"Toyota Corolla 2020\" por ItsDiyor (CC BY 4.0), Sketchfab" },
+    "ford-ka-2015": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/ford-ka-2015.glb", "credito": "Modelo 3D: \"2016 Ford Ka\" por tonielpro520 (CC BY 4.0), Sketchfab" },
+    "nissan-gtr-2009": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/nissan-gtr-2009.glb", "credito": "Modelo 3D: \"Nissan GT-R (R35) Facelift\" por Car2022 (CC BY 4.0), Sketchfab" },
+    "mazda-rx7-1993": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/mazda-rx7-1993.glb", "credito": "Modelo 3D: \"Mazda RX-7 FD\" por Lexyc16 (CC BY 4.0), Sketchfab" },
+    "honda-nsx-1991": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/honda-nsx-1991.glb", "credito": "Modelo 3D: \"Honda NSX 1990\" por Lexyc16 (CC BY 4.0), Sketchfab" },
+    "porsche-911-turbo-930-1985": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/porsche-911-turbo-930-1985.glb", "credito": "Modelo 3D: \"Porsche 911 (930) Turbo 1975\" por Lexyc16 (CC BY 4.0), Sketchfab" },
+    "mitsubishi-lancer-evo-ix-2005": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/mitsubishi-lancer-evo-ix-2005.glb", "credito": "Modelo 3D: \"Mitsubishi Lancer Evolution IX MR GSR (CT9A)\" por Car2022 (CC BY 4.0), Sketchfab" },
+    "dodge-challenger-2015": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/dodge-challenger-2015.glb", "credito": "Modelo 3D: \"( FREE ) Dodge Challenger SRT\" por Lambo_SC04 (CC BY 4.0), Sketchfab" },
+    "chevrolet-camaro-zl1-2017": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/chevrolet-camaro-zl1-2017.glb", "credito": "Modelo 3D: \"2017 Chevrolet Camaro ZL1\" por ddiaz-design (CC BY 4.0), Sketchfab" },
+    "ford-focus-rs-2016": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/ford-focus-rs-2016.glb", "credito": "Modelo 3D: \"2016 Ford Focus RS\" por adrianaflak09 (CC BY 4.0), Sketchfab" },
+    "bmw-m3-e92-2010": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/bmw-m3-e92-2010.glb", "credito": "Modelo 3D: \"BMW M3 e92 [stance]\" por BlackSnow02 (CC BY 4.0), Sketchfab" },
+    "honda-civic-type-r-ek9-1997": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/honda-civic-type-r-ek9-1997.glb", "credito": "Modelo 3D: \"Honda Civic Type R -98 (Free Asset)\" por tiedtke (CC BY 4.0), Sketchfab" },
+    "chevrolet-s10-1995": { "arquivo": "https://github.com/neto-mitsubishi/StreetLancer---Updates/releases/download/v0.82.0/chevrolet-s10-1995.glb", "credito": "Modelo 3D: \"Chevrolet S10\" por David_Holiday (CC BY 4.0), Sketchfab" }
+  }
 }
